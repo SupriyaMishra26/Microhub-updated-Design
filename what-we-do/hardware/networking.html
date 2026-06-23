@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Networking Hardware — MicroHub</title>
+
+  <!-- Canonical URL (SEO best practice) -->
+  <link rel="canonical" href="https://microhub.in/networking/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Networking Hardware — MicroHub Enterprise Networking">
+  <meta property="og:description" content="Enterprise networking hardware — routers, switches, firewalls, access points and cabling for business networks across India.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://microhub.in/networking/">
+
+  <!-- Bootstrap, Fonts, CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Shared Microhub styles -->
+  <link rel="stylesheet" href="../../assets/css/global.css">
+  <link rel="stylesheet" href="../../assets/css/hardware.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="../../assets/images/microhub-icon.png" type="image/png">
+
+  <style>
+    /* ============================================
+       COLOR SYSTEM - MATCHING MAC/ACCESSORIES PAGE (Primary Indigo)
+    ============================================ */
+    :root {
+      --primary: #4F46E5;
+      --primary-dark: #4338CA;
+      --primary-light: #818CF8;
+      --primary-soft: rgba(79, 70, 229, 0.08);
+      --primary-glow: rgba(79, 70, 229, 0.2);
+      --dark-bg: #0B1120;
+      --surface-white: #FFFFFF;
+      --surface-light: #F8FAFE;
+      --text-dark: #0F172A;
+      --text-muted: #475569;
+      --border-light: rgba(15, 23, 42, 0.06);
+      --shadow-sm: 0 12px 30px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 20px 35px -8px rgba(0, 0, 0, 0.08);
+      --shadow-glow: 0 20px 35px -10px rgba(79, 70, 229, 0.2);
+      --card-rgb: 79, 70, 229;
+    }
+
+    /* Section spacing */
+    .section-pad { padding: 3rem 0 !important; }
+    .stats-section { padding: 3rem 0 !important; }
+    .why-laptops-section { padding: 3rem 0 !important; }
+    .pricing-section { padding: 3rem 0 !important; }
+    .testimonials-section { padding: 3rem 0 !important; }
+    .hero-section { padding: 60px 0 30px 0 !important; min-height: 85vh; }
+    .marquee-section { padding: 0.5rem 0 !important; }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(145deg, #0B1120 0%, #111827 100%);
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      left: -10%;
+      width: 80%;
+      height: 120%;
+      background: radial-gradient(ellipse at 20% 40%, rgba(79,70,229,0.12), transparent 60%);
+      pointer-events: none;
+    }
+    .hero-bg-orb, .hero-bg-orb--one, .hero-bg-orb--two { display: none; }
+    .hero-grid-lines {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      opacity: 0.18;
+      background:
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 90px),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.04) 0 1px, transparent 1px 90px);
+      mask-image: radial-gradient(circle at center, #000 0%, #000 44%, transparent 82%);
+      animation: heroGridDrift 22s linear infinite;
+      pointer-events: none;
+    }
+    @keyframes heroGridDrift {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(18px, 12px, 0); }
+    }
+
+    /* Hero Visual Stage with circular lines */
+    .hero-visual-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 500px;
+      width: 100%;
+      overflow: visible;
+    }
+    .circular-lines {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .circle-line {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      border-radius: 50%;
+      border: 1px solid rgba(79, 70, 229, 0.2);
+      transform: translate(-50%, -50%);
+      animation: circleRotate 10s linear infinite;
+    }
+    .circle-line-1 { width: 300px; height: 300px; border-width: 1px; animation-duration: 25s; }
+    .circle-line-2 { width: 450px; height: 450px; border-color: rgba(129, 140, 248, 0.15); animation-duration: 35s; animation-direction: reverse; }
+    .circle-line-3 { width: 600px; height: 600px; border-width: 1.5px; border-color: rgba(79, 70, 229, 0.12); animation-duration: 45s; }
+    .circle-line-4 { width: 750px; height: 750px; border-width: 0.5px; border-style: dashed; border-color: rgba(129, 140, 248, 0.1); animation-duration: 60s; animation-direction: reverse; }
+    .circle-line-5 { width: 900px; height: 900px; border-width: 0.5px; border-color: rgba(79, 70, 229, 0.08); animation-duration: 80s; }
+    @keyframes circleRotate {
+      0% { transform: translate(-50%, -50%) rotate(0deg); }
+      100% { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+    .center-glow {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 180px;
+      height: 180px;
+      transform: translate(-50%, -50%);
+      background: radial-gradient(circle, rgba(79,70,229,0.15), transparent 70%);
+      border-radius: 50%;
+      animation: pulseGlow 3s ease-in-out infinite;
+      pointer-events: none;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.3; transform: translate(-50%, -50%) scale(0.95); }
+      50% { opacity: 0.6; transform: translate(-50%, -50%) scale(1.05); }
+    }
+    .hero-main-img {
+  position: relative;
+  z-index: 2;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.15);
+  /* Add these lines to increase size */
+  max-width: 120%;  /* Increases width beyond container */
+  margin: 0 auto;    /* Centers the image */
+  transform: scale(1.05); /* Scales up by 5% */
+}
+
+/* OR use width specifically */
+.hero-main-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: brightness(0.9) contrast(1.05);
+  /* Add this to make image taller */
+  min-height: 400px;
+  object-fit: cover; /* Maintains aspect ratio while covering area */
+}
+    .hero-main-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(79,70,229,0.15), rgba(0,0,0,0.3));
+      pointer-events: none;
+      border-radius: 28px;
+    }
+    .hero-title {
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+      color: white;
+      margin-bottom: 1rem;
+    }
+    .hero-title-accent {
+      background: linear-gradient(135deg, #FFFFFF, var(--primary-light));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-lead {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.7);
+      max-width: 500px;
+      margin-bottom: 1.5rem;
+    }
+    .hero-proof-list .hero-proof-item { color: rgba(255,255,255,0.6); font-size: 0.8rem; }
+    .hero-mini-card {
+      background: rgba(255,255,255,0.04);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .hero-mini-card strong { color: white; }
+    .hero-mini-card span { color: rgba(255,255,255,0.6); }
+    .hero-secondary-btn {
+      border-color: rgba(255,255,255,0.25);
+      color: white;
+      background: rgba(255,255,255,0.05);
+    }
+    .hero-secondary-btn:hover {
+      border-color: var(--primary-light);
+      background: rgba(79,70,229,0.15);
+      color: white;
+    }
+
+    /* Stats Section */
+    .stats-section {
+      background: linear-gradient(135deg, #0B1120 0%, #0F172A 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .stats-heading {
+      background: linear-gradient(135deg, #FFFFFF 0%, var(--primary-light) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .stat-item {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .stat-number {
+      background: linear-gradient(135deg, #FFFFFF, var(--primary-light));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .stat-label { color: var(--primary-light); }
+
+    /* ========== FAQ SECTION - TWO COLUMN LAYOUT (FROM ACCESSORIES/MAC) ========== */
+    .faq-section-redesign {
+      background: #F8FAFE;
+      padding: 3rem 0;
+    }
+    .faq-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .faq-header h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #0F172A;
+      margin-bottom: 0.5rem;
+    }
+    .faq-header h2 span { color: var(--primary); }
+    .faq-header p {
+      color: #64748B;
+      font-size: 0.95rem;
+    }
+    .faq-two-column {
+      display: flex;
+      gap: 2.5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .faq-topics {
+      flex: 0 0 180px;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .topic-item {
+      padding: 0.9rem 1rem 0.9rem 1rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #334155;
+      background: white;
+      border-radius: 12px;
+      border: 1px solid #E2E8F0;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .topic-item i {
+      color: var(--primary);
+      font-size: 1rem;
+      width: 20px;
+    }
+    .topic-item:hover {
+      border-color: var(--primary-light);
+      background: #F8FAFE;
+      transform: translateX(3px);
+    }
+    .faq-questions {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .faq-item {
+      background: white;
+      border-radius: 16px;
+      border: 1px solid #E2E8F0;
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
+    .faq-item:hover {
+      border-color: var(--primary-light);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+    .faq-question {
+      width: 100%;
+      padding: 1rem 1.3rem;
+      background: white;
+      border: none;
+      text-align: left;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #0F172A;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .faq-question:hover {
+      background: #F8FAFE;
+    }
+    .faq-question i {
+      color: var(--primary);
+      font-size: 1rem;
+      transition: transform 0.2s;
+    }
+    .faq-question.active i {
+      transform: rotate(180deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+      padding: 0 1.3rem;
+      color: #475569;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      border-top: none;
+    }
+    .faq-answer.show {
+      max-height: 300px;
+      padding: 0 1.3rem 1rem 1.3rem;
+      border-top: 1px solid #E2E8F0;
+    }
+    .faq-footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+    }
+    .faq-footer p {
+      color: #64748B;
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .btn-faq-contact {
+      background: var(--primary);
+      color: white;
+      padding: 0.65rem 1.5rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s;
+    }
+    .btn-faq-contact:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      color: white;
+    }
+
+    /* Pricing cards */
+    .pricing-card.featured { border: 2px solid var(--primary); }
+    .pricing-badge { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); }
+    .btn-primary-custom { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); }
+    .btn-outline-custom:hover { border-color: var(--primary); color: var(--primary); }
+    .why-story-index { color: rgba(79,70,229,0.3); }
+    .why-story-meta span::before { background: linear-gradient(135deg, var(--primary), var(--primary-light)); }
+
+    /* CTA Fusion */
+    .cta-fusion {
+      background: linear-gradient(125deg, #4F46E5 0%, #201d5d 100%);
+      border-radius: 40px;
+      padding: 2rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-fusion::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      left: -10%;
+      width: 60%;
+      height: 140%;
+      background: radial-gradient(ellipse at 20% 40%, rgba(255,255,255,0.12), transparent 70%);
+      pointer-events: none;
+    }
+    .cta-fusion h2 {
+      color: white;
+      font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .cta-fusion p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      max-width: 550px;
+    }
+    .btn-fusion-white {
+      background: white;
+      color: var(--primary-dark);
+      border: none;
+      padding: 0.7rem 1.8rem;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+    .btn-fusion-white:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px -8px rgba(0, 0, 0, 0.25);
+      background: #F8FAFF;
+    }
+
+    /* Brand Partner Section - Dark Background */
+    .brand-partner-dark {
+      background: linear-gradient(140deg, #262372 0%, #232144 54%, #2b2a41 100%);
+      padding: 3rem 0;
+    }
+    .brand-partner-dark .section-title {
+      color: white;
+    }
+    .brand-partner-dark .section-title span {
+      color: var(--primary);
+    }
+    .brand-partner-dark .section-desc {
+      color: rgba(255, 255, 255, 0.7);
+    }
+    .brand-partner-dark .partner-logos-row {
+      background: rgba(255, 255, 255, 0.03);
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    .brand-partner-dark .partner-logo-item {
+      position: relative;
+      transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+      overflow: hidden;
+    }
+    .brand-partner-dark .partner-logo-item:hover {
+      transform: translateY(-4px) scale(1.02);
+      border-color: rgba(129, 140, 248, 0.5);
+      box-shadow: 0 8px 25px -8px rgba(79, 70, 229, 0.4);
+    }
+    .brand-partner-dark .partner-logo-item::before {
+      content: '';
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      right: -2px;
+      bottom: -2px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light), var(--primary));
+      border-radius: inherit;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+      z-index: -1;
+    }
+    .brand-partner-dark .partner-logo-item:hover::before {
+      opacity: 0.3;
+    }
+    .brand-partner-dark .partner-logo-item i {
+      transition: all 0.3s ease;
+    }
+    .brand-partner-dark .partner-logo-item:hover i {
+      transform: scale(1.15) rotate(5deg);
+      filter: drop-shadow(0 0 8px rgba(129, 140, 248, 0.5));
+    }
+    .brand-partner-dark .partner-logo-item span {
+      color: rgba(255, 255, 255, 0.9) !important;
+      transition: color 0.3s ease;
+    }
+    .brand-partner-dark .partner-logo-item:hover span {
+      color: var(--primary-light) !important;
+    }
+    .brand-partner-dark .partner-logo-sep {
+      background: rgba(255, 255, 255, 0.1);
+    }
+    .brand-partner-dark .badge-outline-custom {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.15);
+      color: var(--primary-light);
+      transition: all 0.3s ease;
+    }
+    .brand-partner-dark .badge-outline-custom:hover {
+      border-color: var(--primary-light);
+      background: rgba(129, 140, 248, 0.1);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 768px) {
+      .faq-two-column {
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+      .faq-topics {
+        flex: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 0.8rem;
+      }
+      .topic-item {
+        justify-content: center;
+      }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+      .hero-visual-stage { min-height: 400px; }
+    }
+    @media (max-width: 576px) {
+      .stats-grid { grid-template-columns: 1fr; }
+      .cta-fusion { padding: 1.5rem; border-radius: 28px; }
+      .btn-fusion-white { width: 100%; justify-content: center; margin-top: 0.8rem; }
+      .faq-question { padding: 0.9rem 1.2rem; font-size: 0.88rem; }
+    }
+  </style>
+</head>
+<body data-site-root="">
+
+<!-- NAVBAR -->
+<div id="navbar-root" data-include="/components/navbar.html"></div>
+
+<!-- HERO SECTION with circular lines -->
+<section class="hero-section">
+  <div class="hero-grid-lines" aria-hidden="true"></div>
+  <div class="container hero-content-shell">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <h1 class="hero-title fade-in-up-2">
+          Enterprise Networking<br>
+          <span class="hero-title-accent">Hardware for Teams</span>
+        </h1>
+        <p class="hero-lead fade-in-up-3">
+          Cisco, Ubiquiti, Fortinet, Aruba &amp; more — authorized enterprise networking procurement, configured and deployed across India for businesses of any size.
+        </p>
+        <div class="d-flex gap-3 flex-wrap hero-btns fade-in-up-4">
+          <a href="../../insights/pricing.html" class="btn-outline-custom hero-secondary-btn">
+            View Pricing
+          </a>
+        </div>
+        <div class="hero-proof-list fade-in-up-4">
+          <div class="hero-proof-item"><i class="bi bi-check-circle-fill"></i> Authorized Partner — Cisco, Fortinet, Ubiquiti</div>
+          <div class="hero-proof-item"><i class="bi bi-check-circle-fill"></i> On-site installation available</div>
+          <div class="hero-proof-item"><i class="bi bi-check-circle-fill"></i> Pre-configured &amp; rack-ready</div>
+        </div>
+        <div class="hero-mini-grid fade-in-up-4">
+          <div class="hero-mini-card"><strong>5+</strong><span>Top brands</span></div>
+          <div class="hero-mini-card"><strong>10Gbps</strong><span>Up to core speeds</span></div>
+          <div class="hero-mini-card"><strong>PAN India</strong><span>Delivery</span></div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="hero-visual-stage fade-in-up-4">
+          <div class="circular-lines">
+            <div class="circle-line circle-line-1"></div>
+            <div class="circle-line circle-line-2"></div>
+            <div class="circle-line circle-line-3"></div>
+            <div class="circle-line circle-line-4"></div>
+            <div class="circle-line circle-line-5"></div>
+            <div class="center-glow"></div>
+          </div>
+          <div class="hero-main-img">
+            <img src="../../assets/images/Hardware/networking1.avif" alt="Enterprise networking hardware">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE SECTION -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <span class="marquee-item"><i class="bi bi-router"></i> Cisco Catalyst Switches</span>
+    <span class="marquee-item"><i class="bi bi-wifi"></i> Ubiquiti UniFi APs</span>
+    <span class="marquee-item"><i class="bi bi-shield-lock"></i> Fortinet FortiGate Firewall</span>
+    <span class="marquee-item"><i class="bi bi-router"></i> Aruba Core Switches</span>
+    <span class="marquee-item"><i class="bi bi-hdd-network"></i> TP-Link Omada Series</span>
+    <span class="marquee-item"><i class="bi bi-shield-check"></i> SD-WAN Ready</span>
+    <span class="marquee-item"><i class="bi bi-reception-4"></i> Wi-Fi 6 / 6E</span>
+    <span class="marquee-item"><i class="bi bi-patch-check"></i> Authorized Reseller</span>
+    <span class="marquee-item"><i class="bi bi-headset"></i> On-site Support</span>
+    <span class="marquee-item"><i class="bi bi-lightning-charge"></i> Pre-configured Dispatch</span>
+    <span class="marquee-item"><i class="bi bi-router"></i> Cisco Catalyst Switches</span>
+    <span class="marquee-item"><i class="bi bi-wifi"></i> Ubiquiti UniFi APs</span>
+    <span class="marquee-item"><i class="bi bi-shield-lock"></i> Fortinet FortiGate Firewall</span>
+    <span class="marquee-item"><i class="bi bi-router"></i> Aruba Core Switches</span>
+    <span class="marquee-item"><i class="bi bi-hdd-network"></i> TP-Link Omada Series</span>
+    <span class="marquee-item"><i class="bi bi-shield-check"></i> SD-WAN Ready</span>
+    <span class="marquee-item"><i class="bi bi-reception-4"></i> Wi-Fi 6 / 6E</span>
+    <span class="marquee-item"><i class="bi bi-patch-check"></i> Authorized Reseller</span>
+    <span class="marquee-item"><i class="bi bi-headset"></i> On-site Support</span>
+    <span class="marquee-item"><i class="bi bi-lightning-charge"></i> Pre-configured Dispatch</span>
+  </div>
+</div>
+
+<!-- PRODUCT SPOTLIGHT -->
+<section class="section-pad" id="products" style="background:linear-gradient(180deg,rgba(79,70,229,0.05) 0%,#f8fbff 44%,#ffffff 100%);">
+  <div class="container">
+    <div class="laptops-spotlight reveal" style="background: linear-gradient(140deg, #262372 0%, #232144 54%, #2b2a41 100%);">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5">
+          <h2 class="laptops-spotlight-title">Enterprise-grade networking. Deployed, not just delivered.</h2>
+          <p class="laptops-spotlight-desc">Every device is sourced through authorized channels, pre-configured to your network topology, and tested before shipping — so your team plugs in and goes live on day one.</p>
+          <div class="spotlight-points">
+            <span><i class="bi bi-check2-circle"></i> Pre-configured VLANs, SSIDs &amp; firewall policies included</span>
+            <span><i class="bi bi-check2-circle"></i> On-site rack installation &amp; cabling available</span>
+            <span><i class="bi bi-check2-circle"></i> GST invoicing and full OEM warranty documentation</span>
+          </div>
+          <div class="spotlight-metrics">
+            <div class="spotlight-metric"><strong>5+</strong><span>OEM brands stocked</span></div>
+            <div class="spotlight-metric"><strong>PAN India</strong><span>Delivery coverage</span></div>
+            <div class="spotlight-metric"><strong>3-yr</strong><span>Warranty options</span></div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="spotlight-visual reveal reveal-delay-2">
+            <div class="spotlight-visual-img" style="background-image:url('../../assets/images/Hardware/networking2.webp');background-size:cover;background-position:center;"></div>
+            <div class="spotlight-float-chip"><i class="bi bi-shield-lock"></i> Pre-configured &amp; secured</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!-- PRODUCT CARDS -->
+     <!--
+    <div class="row g-4 mt-2" id="products-grid">
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-router"></i></span>
+            <span class="product-highlight-pill">Switches · Most Popular</span>
+          </div>
+          <h3>Cisco Catalyst 9200</h3>
+          <p>The gold standard for enterprise access switching — intelligent, secure, and built for modern campus networks and hybrid work environments.</p>
+          <div class="product-highlight-list">
+            <span>24/48 Ports</span><span>PoE+</span><span>Stacking Ready</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹55,000</span>
+             <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-wifi"></i></span>
+            <span class="product-highlight-pill">Access Points</span>
+          </div>
+          <h3>Ubiquiti UniFi U6 Pro</h3>
+          <p>Wi-Fi 6 access points with centralized cloud management — blanket coverage for offices, warehouses, and multi-floor deployments.</p>
+          <div class="product-highlight-list">
+            <span>Wi-Fi 6</span><span>4x4 MU-MIMO</span><span>Cloud Managed</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹18,500</span>
+           <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span> 
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-shield-lock"></i></span>
+            <span class="product-highlight-pill">Firewalls</span>
+          </div>
+          <h3>Fortinet FortiGate 60F</h3>
+          <p>Next-generation firewall with AI-powered threat intelligence — unified SD-WAN, IPS, and web filtering in a single appliance for SMBs and branches.</p>
+          <div class="product-highlight-list">
+            <span>NGFW</span><span>SD-WAN</span><span>10Gbps Throughput</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹42,000</span>
+           <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-hdd-network"></i></span>
+            <span class="product-highlight-pill">Core Switches</span>
+          </div>
+          <h3>Aruba CX 6300 Series</h3>
+          <p>High-performance core and distribution switching — modular, resilient, and built for data centres and large enterprise floors.</p>
+          <div class="product-highlight-list">
+            <span>10/25GbE</span><span>VSX Redundancy</span><span>AOS-CX OS</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹1,80,000</span>
+             <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-reception-4"></i></span>
+            <span class="product-highlight-pill">Wi-Fi 6E APs</span>
+          </div>
+          <h3>Cisco Catalyst 9166</h3>
+          <p>Tri-band Wi-Fi 6E access points for high-density environments — built for auditoriums, trading floors, and next-gen campus deployments.</p>
+          <div class="product-highlight-list">
+            <span>Wi-Fi 6E</span><span>Tri-band</span><span>DNA Center</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹65,000</span>
+            <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span> 
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-diagram-3"></i></span>
+            <span class="product-highlight-pill">SMB Bundle</span>
+          </div>
+          <h3>TP-Link Omada Stack</h3>
+          <p>Cost-effective Omada SDN solution for growing businesses — cloud-managed switches, APs, and gateway in a single unified dashboard.</p>
+          <div class="product-highlight-list">
+            <span>SDN Controller</span><span>PoE Switches</span><span>EAP APs</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹25,000</span>
+           <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span> 
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+-->
+
+<!-- STATS SECTION -->
+<section class="stats-section">
+  <div class="container">
+    <h3 class="stats-heading reveal">Enterprise networking, delivered and deployed by Microhub.</h3>
+    <p class="stats-subtext reveal">From a single access point to a full-campus network rollout — Microhub handles every step of networking hardware procurement and deployment in India.</p>
+    <div class="stats-grid reveal">
+      <div class="stat-item"><div class="stat-number">300+</div><div class="stat-label">Networks Deployed</div><div class="stat-note">Across offices, campuses, and data centres.</div></div>
+      <div class="stat-item"><div class="stat-number">Wi-Fi 6E</div><div class="stat-label">Latest Standard</div><div class="stat-note">All current-gen APs and switches in stock.</div></div>
+      <div class="stat-item"><div class="stat-number">&lt;48h</div><div class="stat-label">Dispatch SLA</div><div class="stat-note">Pre-configured and shipped fast.</div></div>
+      <div class="stat-item"><div class="stat-number">3yr</div><div class="stat-label">Warranty Options</div><div class="stat-note">OEM-backed cover on every device.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY MICROHUB FOR NETWORKING -->
+<section class="section-pad why-laptops-section">
+  <div class="container">
+    <div class="text-center mb-4 reveal">
+      <h2 class="section-title">The Smartest Way to <span>Buy Networking Hardware</span></h2>
+      <p class="section-desc mx-auto">Microhub is an authorized partner for Cisco, Fortinet, Ubiquiti, and Aruba — we handle procurement, pre-configuration, installation, and long-term support so your IT team focuses on strategy, not logistics.</p>
+    </div>
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-5 d-flex">
+        <figure class="why-story-media reveal reveal-delay-1" style="flex:1 1 auto;margin:0;">
+          <img src="../../assets/images/Hardware/networking3.webp" alt="Network rack installation">
+        </figure>
+      </div>
+      <div class="col-lg-7 d-flex">
+        <div class="why-story-copy reveal reveal-delay-2">
+          <h3 class="why-story-title">From order to online — we handle the entire network deployment.</h3>
+          <p class="why-story-lead">Enterprise networking is more than boxes in a rack. Microhub bridges the gap with pre-configuration, on-site installation, and ongoing support — all in one relationship.</p>
+          <div class="why-story-list">
+            <article class="why-story-item"><span class="why-story-index">01</span><div class="why-story-body"><h4>Network design &amp; hardware sizing</h4><p>Our certified engineers map your floor plan, user count, and bandwidth needs to the right hardware — switches, APs, and firewalls specced for today and scaled for growth.</p></div></article>
+            <article class="why-story-item"><span class="why-story-index">02</span><div class="why-story-body"><h4>Pre-configuration before dispatch</h4><p>VLANs, SSIDs, firewall rules, and management credentials are configured in our lab — your team unpacks the device, mounts it, and plugs in. No CLI required on-site.</p></div></article>
+            <article class="why-story-item"><span class="why-story-index">03</span><div class="why-story-body"><h4>Volume pricing &amp; OEM warranty</h4><p>Microhub unlocks partner pricing on bulk orders and ensures every device ships with complete OEM warranty documentation and a valid GST invoice for ITC claims.</p></div></article>
+            <article class="why-story-item"><span class="why-story-index">04</span><div class="why-story-body"><h4>Ongoing support &amp; AMC</h4><p>Hardware failures, firmware updates, and capacity expansions — all handled by Microhub's network team. One call, one relationship, zero vendor runaround.</p></div></article>
+          </div>
+          <div class="why-story-meta"><span>Authorized OEM Partner</span><span>PAN India delivery</span><span>On-site installation</span></div>
+          <div class="why-story-actions"><a href="../../get-started/signup.html" class="btn-primary-custom">Get a Quote <i class="bi bi-arrow-right"></i></a><p>Trusted by Indian startups, enterprises, and institutions for end-to-end networking procurement.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND PARTNER SECTION -->
+<section class="brand-partner-dark">
+  <div class="container">
+    <div class="text-center mb-4 reveal">
+      <h2 class="section-title">Official <span>Authorized Partner</span></h2>
+      <p class="section-desc mx-auto">Every device sold by Microhub is genuine, covered by full OEM warranty, and sourced directly through authorized distribution channels in India.</p>
+    </div>
+    <div class="partner-logos-row reveal reveal-delay-1">
+      <div class="partner-logo-item"><i class="bi bi-router" style="font-size:1.8rem; color: #049FD9;"></i><span>Cisco</span></div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item"><i class="bi bi-shield-lock" style="font-size:1.8rem; color:#ef2a1f"></i><span>Fortinet</span></div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item"><i class="bi bi-wifi" style="font-size:1.8rem; color: #4338CA"></i><span>Ubiquiti</span></div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item"><i class="bi bi-hdd-network" style="font-size:1.8rem; color: #ff8001;"></i><span>Aruba</span></div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item"><i class="bi bi-diagram-3" style="font-size:1.8rem; color: #4accd5;"></i><span>TP-Link</span></div>
+    </div>
+    <div class="d-flex justify-content-center gap-3 flex-wrap mt-3 reveal reveal-delay-2">
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;"><i class="bi bi-patch-check-fill" style="color:var(--primary)"></i> Authorized Reseller</div>
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;"><i class="bi bi-shield-fill-check" style="color:var(--primary)"></i> Full OEM Warranty</div>
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;"><i class="bi bi-tools" style="color:var(--primary)"></i> On-site Installation</div>
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;"><i class="bi bi-reception-4" style="color:var(--primary)"></i> Wi-Fi 6 &amp; 6E Ready</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+
+
+<!-- TESTIMONIALS -->
+<!-- <section class="section-pad testimonials-section">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <h2 class="section-title">Trusted by <span>India's Best Teams</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Microhub deployed Cisco switching and Ubiquiti APs across our 5-floor HQ in 3 days. Pre-configuration meant zero downtime during the migration. Phenomenal execution."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div><div class="testimonial-name">Arjun Kapoor</div><div class="testimonial-role">IT Head, Nexora Technologies</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"We needed FortiGate firewalls across 12 branch offices. Microhub standardized the config, shipped to each branch, and our team just racked and powered on. Incredible process."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">NS</div>
+            <div><div class="testimonial-name">Neha Sharma</div><div class="testimonial-role">Network Manager, BrightEdge Finance</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Microhub designed our entire campus network from scratch — spine-leaf switching, Wi-Fi 6E coverage, and SD-WAN. On time, on budget, and our NOC team was trained on day one."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">VR</div>
+            <div><div class="testimonial-name">Vikram Rao</div><div class="testimonial-role">CTO, CloudVerse Systems</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+
+
+   
+
+<!-- FAQ SECTION - TWO COLUMN LAYOUT (IDENTICAL TO MAC/ACCESSORIES) -->
+<section class="faq-section-redesign">
+  <div class="container">
+    <div class="faq-header">
+      <h2>Frequently Asked <span>Questions</span></h2>
+      <p>Everything you need to know about buying enterprise networking hardware through Microhub.</p>
+    </div>
+    <div class="faq-two-column">
+      <!-- Left Column - Topics -->
+      <div class="faq-topics">
+        <div class="topic-item"><i class="bi bi-patch-check-fill"></i> Authorized Reseller</div>
+        <div class="topic-item"><i class="bi bi-sliders"></i> Pre-Configuration</div>
+        <div class="topic-item"><i class="bi bi-tools"></i> On-site Installation</div>
+        <div class="topic-item"><i class="bi bi-percent"></i> Volume Discounts</div>
+        <div class="topic-item"><i class="bi bi-headset"></i> Post-Deployment Support</div>
+      </div>
+      
+      <!-- Right Column - Questions & Answers -->
+      <div class="faq-questions">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            Are you an authorized reseller for Cisco and Fortinet?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Yes. Microhub is an <strong>authorized partner</strong> for Cisco, Fortinet, Ubiquiti, Aruba, and TP-Link. Every device we sell is genuine, sourced through authorized Indian distribution, and covered by full OEM warranty. You receive a valid GST invoice for input tax credit.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            Can devices be pre-configured before shipping?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Yes — this is one of Microhub's core services. Our engineers configure VLANs, SSIDs, firewall policies, management IPs, and credentials in our lab before dispatch. Devices arrive <strong>ready to rack and power on</strong>, minimising on-site deployment time and risk.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            Do you provide on-site installation and cabling?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Yes. Microhub offers on-site rack installation, structured cabling, AP mounting, and end-to-end network commissioning across India. Our certified engineers handle the full physical and logical deployment — just raise a request when you enquire and we'll include it in your quote.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            Do you offer volume discounts for bulk orders?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Yes. For orders of <strong>10+ units</strong> we unlock OEM partner pricing, which is consistently better than retail. For 25+ unit or multi-site projects, we assign a dedicated account manager, offer phased delivery scheduling, and provide standardized configuration templates across all locations.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            What post-deployment support do you provide?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Microhub offers Annual Maintenance Contracts (AMC) covering remote monitoring, firmware management, fault resolution, and hardware replacement coordination with OEMs. Enterprise and Data Centre customers get access to our <strong>24/7 Network Operations Centre (NOC)</strong> for continuous visibility and rapid incident response.
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="faq-footer">
+      <p>Still have questions? Our networking team is happy to help.</p>
+      <a href="../../get-started/signup.html" class="btn-faq-contact">
+        Talk to Sales <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<div style="padding: 0 0 3rem 0;">
+  <div class="container">
+    <div class="cta-fusion">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-md-7">
+          <h2>Deploy enterprise-grade networking across your organization</h2>
+          <p>Get authorized networking hardware delivered pre-configured, with on-site installation options and one dedicated support relationship — from a single switch to a full-campus rollout.</p>
+        </div>
+        <div class="col-md-auto mt-3 mt-md-0">
+          <a href="../../get-started/signup.html" class="btn-fusion-white">
+            Get a Quote <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div id="footer-root" data-include="/components/footer.html"></div>
+<button id="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script>
+  // FAQ toggle function - identical to accessories/mac page
+  function toggleFAQ(button) {
+    const answer = button.nextElementSibling;
+    
+    // Close all other FAQs
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      if (btn !== button && btn.classList.contains('active')) {
+        btn.classList.remove('active');
+        btn.nextElementSibling.classList.remove('show');
+      }
+    });
+    
+    // Toggle current
+    button.classList.toggle('active');
+    answer.classList.toggle('show');
+  }
+  
+  // Open first FAQ by default on page load
+  document.addEventListener('DOMContentLoaded', function() {
+    const firstFaq = document.querySelector('.faq-question');
+    if (firstFaq) {
+      firstFaq.classList.add('active');
+      firstFaq.nextElementSibling.classList.add('show');
+    }
+  });
+</script>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/component-loader.js"></script>
+<script src="../../assets/js/navigation.js"></script>
+<script src="../../assets/js/main.js"></script>
+<script src="../../assets/js/enhancements.js"></script>
+</body>
+</html>

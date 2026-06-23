@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Contact Us | Microhub Technologies</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <link rel="stylesheet" href="../assets/css/footer-styles.css">
+  <link rel="icon" href="../assets/images/microhub-icon.png" type="image/png">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background: linear-gradient(135deg, #f9fafb 0%, #ffffff 40%, #eff6ff 100%);
+      overflow-x: hidden;
+    }
+
+    /* ========== CORE ANIMATIONS ========== */
+    @keyframes floatX1 {
+      0% { transform: translate(0px, 0px); }
+      50% { transform: translate(50px, 30px); }
+      100% { transform: translate(0px, 0px); }
+    }
+    @keyframes floatX2 {
+      0% { transform: translate(0px, 0px); }
+      50% { transform: translate(-30px, -40px); }
+      100% { transform: translate(0px, 0px); }
+    }
+    @keyframes floatY {
+      0% { transform: translate(0px, 0px); }
+      50% { transform: translate(10px, -20px); }
+      100% { transform: translate(0px, 0px); }
+    }
+    @keyframes scaleRotate1 {
+      0% { transform: scale(1) rotate(0deg); }
+      50% { transform: scale(1.2) rotate(180deg); }
+      100% { transform: scale(1) rotate(360deg); }
+    }
+    @keyframes scaleRotate2 {
+      0% { transform: scale(1.2) rotate(360deg); }
+      50% { transform: scale(1) rotate(180deg); }
+      100% { transform: scale(1.2) rotate(0deg); }
+    }
+    @keyframes rotateSlow {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInLeft {
+      0% { opacity: 0; transform: translateX(-50px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes fadeInRight {
+      0% { opacity: 0; transform: translateX(50px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    /* ========== WAVY & FLOWING ANIMATIONS (only for backgrounds, not the card) ========== */
+    @keyframes waveFlow1 {
+      0% { transform: translateX(0%) translateY(0px); }
+      25% { transform: translateX(-2%) translateY(-6px); }
+      50% { transform: translateX(0%) translateY(0px); }
+      75% { transform: translateX(2%) translateY(6px); }
+      100% { transform: translateX(0%) translateY(0px); }
+    }
+    @keyframes waveFlow2 {
+      0% { transform: translateX(0%) translateY(0px) scaleX(1); }
+      50% { transform: translateX(-3%) translateY(-4px) scaleX(1.01); }
+      100% { transform: translateX(0%) translateY(0px) scaleX(1); }
+    }
+    @keyframes gentleUndulation {
+      0% { transform: translateY(0px) rotate(0deg); }
+      33% { transform: translateY(-4px) rotate(0.5deg); }
+      66% { transform: translateY(4px) rotate(-0.5deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
+    }
+    
+    .animate-wave-flow {
+      animation: waveFlow1 8s ease-in-out infinite;
+    }
+    .animate-wave-flow-slow {
+      animation: waveFlow2 12s ease-in-out infinite;
+    }
+    .animate-undulation {
+      animation: gentleUndulation 6s ease-in-out infinite;
+    }
+    
+    /* Banner */
+    .banner {
+      background: linear-gradient(105deg, #0f2b5c 0%, #1e3a8a 35%, #2563eb 100%);
+      color: white;
+      padding: 4rem 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .banner-bubble1 {
+      position: absolute;
+      top: -2.5rem;
+      left: -2.5rem;
+      width: 10rem;
+      height: 10rem;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      filter: blur(40px);
+      animation: floatX1 15s infinite ease-in-out;
+    }
+    .banner-bubble2 {
+      position: absolute;
+      bottom: -3rem;
+      right: -2.5rem;
+      width: 15rem;
+      height: 15rem;
+      background: rgba(251,146,60,0.25);
+      border-radius: 50%;
+      filter: blur(50px);
+      animation: floatX2 20s infinite ease-in-out;
+    }
+    
+    /* Wavy SVG overlay on banner */
+    .banner-waves {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      line-height: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .banner-waves svg {
+      position: relative;
+      display: block;
+      width: calc(100% + 1.3px);
+      height: 60px;
+      animation: waveFlow2 10s ease-in-out infinite;
+    }
+    
+    .banner h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      position: relative;
+      z-index: 2;
+      animation: fadeInDown 0.8s forwards;
+    }
+    .banner p {
+      font-size: 1.125rem;
+      margin-top: 1.25rem;
+      max-width: 42rem;
+      margin-left: auto;
+      margin-right: auto;
+      position: relative;
+      z-index: 2;
+      animation: fadeInUp 0.8s 0.2s forwards;
+      opacity: 0;
+      animation-fill-mode: forwards;
+    }
+    @media (min-width: 768px) {
+      .banner h1 { font-size: 3rem; }
+      .banner { padding: 5rem 2rem; }
+      .banner-waves svg { height: 80px; }
+    }
+
+    /* Container */
+    .contact-container {
+      max-width: 80rem;
+      margin: 0 auto;
+      padding: 3rem 1rem;
+      position: relative;
+      z-index: 5;
+    }
+    @media (min-width: 640px) {
+      .contact-container { padding: 3rem 1.5rem; }
+    }
+
+    /* Main card - STABLE, NO MOVEMENT */
+    .contact-card {
+      background: white;
+      border-radius: 1.5rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+      /* NO animation that moves the card - completely stable */
+    }
+    @media (min-width: 1024px) {
+      .contact-card {
+        flex-direction: row;
+      }
+    }
+
+    /* Left Panel with wavy organic feel */
+    .left-panel {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #2563eb, #1e40af, #0f2b5c);
+    }
+    @media (min-width: 1024px) {
+      .left-panel {
+        width: 50%;
+      }
+    }
+    
+    /* Wavy animated background on left panel */
+    .left-wavy-bg {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      opacity: 0.15;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .left-wavy-bg svg {
+      width: 100%;
+      height: auto;
+      animation: waveFlow1 12s ease-in-out infinite;
+    }
+    
+    .left-bg-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.08;
+      pointer-events: none;
+    }
+    .left-bg-pattern svg {
+      width: 100%;
+      height: 100%;
+    }
+    .animated-bg-elements {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .content-wrapper {
+      position: relative;
+      z-index: 10;
+      padding: 1.5rem;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      color: white;
+    }
+    @media (min-width: 1024px) {
+      .content-wrapper {
+        padding: 2.5rem;
+      }
+    }
+    .left-title {
+      font-size: 1.875rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+    }
+    @media (min-width: 1024px) {
+      .left-title {
+        font-size: 2.25rem;
+      }
+    }
+    .left-desc {
+      font-size: 1.125rem;
+      margin-bottom: 2rem;
+      color: #bfdbfe;
+      line-height: 1.625;
+    }
+    .feature-list {
+      margin-bottom: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      transition: transform 0.3s ease;
+    }
+    .feature-item:hover {
+      transform: translateX(8px);
+    }
+    .feature-icon {
+      background: rgba(255,255,255,0.2);
+      padding: 0.75rem;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(4px);
+    }
+    .feature-icon svg {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+    .feature-text h4 {
+      font-weight: 600;
+      font-size: 1rem;
+    }
+    .feature-text p {
+      font-size: 0.875rem;
+      color: #bfdbfe;
+    }
+    .contact-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: #bfdbfe;
+      transition: all 0.2s;
+    }
+    .contact-row a {
+      color: #bfdbfe;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .contact-row a:hover {
+      color: white;
+      text-decoration: underline;
+    }
+    .deco-ring {
+      position: absolute;
+      bottom: 2rem;
+      right: 2rem;
+      opacity: 0.25;
+      animation: rotateSlow 30s infinite linear;
+    }
+    .ring-outer {
+      width: 6rem;
+      height: 6rem;
+      border: 2px solid rgba(255,255,255,0.6);
+      border-radius: 9999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .ring-inner {
+      width: 4rem;
+      height: 4rem;
+      border: 2px solid rgba(255,255,255,0.5);
+      border-radius: 9999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .ring-dot {
+      width: 2rem;
+      height: 2rem;
+      background: rgba(255,255,255,0.7);
+      border-radius: 9999px;
+    }
+
+    /* Right Panel */
+    .right-panel {
+      background: #f9fafb;
+      padding: 1.5rem;
+      position: relative;
+    }
+    @media (min-width: 1024px) {
+      .right-panel {
+        width: 50%;
+        padding: 2.5rem;
+      }
+    }
+    .form-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #1f2937;
+      margin-bottom: 1.5rem;
+    }
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    @media (min-width: 768px) {
+      .form-row {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .form-input, .form-textarea {
+      width: 100%;
+      padding: 1rem;
+      border: 1px solid #d1d5db;
+      border-radius: 0.75rem;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+      background: white;
+      font-family: inherit;
+    }
+    .form-input:focus, .form-textarea:focus {
+      outline: none;
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+      transform: translateY(-2px);
+    }
+    .form-textarea {
+      resize: vertical;
+      min-height: 6rem;
+    }
+    .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+    .checkbox-group input {
+      margin-top: 0.25rem;
+      width: 1rem;
+      height: 1rem;
+      accent-color: #2563eb;
+    }
+    .checkbox-group label {
+      font-size: 0.875rem;
+      color: #374151;
+      line-height: 1.5;
+    }
+    .privacy-text {
+      font-size: 0.75rem;
+      color: #6b7280;
+      line-height: 1.5;
+    }
+    .submit-btn {
+      width: 100%;
+      background: linear-gradient(90deg, #2563eb, #1d4ed8);
+      color: white;
+      padding: 1rem;
+      border: none;
+      border-radius: 0.75rem;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      position: relative;
+      overflow: hidden;
+    }
+    .submit-btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.5s;
+    }
+    .submit-btn:hover::before {
+      left: 100%;
+    }
+    .submit-btn:hover {
+      background: linear-gradient(90deg, #1d4ed8, #1e3a8a);
+      transform: scale(1.02);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+    }
+    .submit-btn:active {
+      transform: scale(0.98);
+    }
+    .spinner {
+      display: inline-block;
+      width: 1.25rem;
+      height: 1.25rem;
+      border: 2px solid white;
+      border-top-color: transparent;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    /* Toast */
+    .toast-message {
+      position: fixed;
+      bottom: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1f2937;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      z-index: 1000;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s;
+      white-space: nowrap;
+      box-shadow: 0 10px 15px -3px rgba(0,0,0,0.2);
+    }
+    @media (max-width: 640px) {
+      .toast-message { white-space: normal; max-width: 90%; text-align: center; }
+    }
+    .toast-message.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .toast-message.success {
+      background: #059669;
+    }
+    .toast-message.error {
+      background: #dc2626;
+    }
+  
+    /* Site theme alignment: keep this page in the same system as home. */
+    body {
+      font-family: var(--font);
+      background: var(--white);
+      color: var(--text);
+    }
+
+    .banner {
+      padding-top: 8rem;
+      background: linear-gradient(135deg, #121A24 0%, #0f172a 48%, #2D3D4F 100%);
+    }
+
+    .banner h1 {
+      color: var(--white);
+      letter-spacing: -0.04em;
+    }
+
+    .contact-container {
+      padding-top: 4.5rem;
+      padding-bottom: 5rem;
+    }
+
+    .contact-card {
+      border: 1px solid rgba(99, 102, 241, 0.12);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 24px 54px rgba(15, 23, 42, 0.1);
+    }
+
+    .left-panel {
+      background: linear-gradient(155deg, var(--primary-dark) 0%, var(--primary) 56%, #1a2332 100%);
+    }
+
+    .left-title,
+    .form-title {
+      letter-spacing: -0.03em;
+    }
+
+    .left-desc,
+    .feature-text p,
+    .contact-row,
+    .contact-row a {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .feature-icon {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .right-panel {
+      background: linear-gradient(180deg, #ffffff 0%, #f8faff 100%);
+    }
+
+    .form-title {
+      color: var(--dark);
+    }
+
+    .form-input,
+    .form-textarea {
+      border-color: var(--border);
+      border-radius: 8px;
+      color: var(--dark);
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+      transform: none;
+    }
+
+    .checkbox-group input {
+      accent-color: var(--primary);
+    }
+
+    .submit-btn {
+      background: var(--primary);
+      border: 2px solid var(--primary);
+      border-radius: 8px;
+      box-shadow: none;
+    }
+
+    .submit-btn:hover {
+      background: var(--primary-dark);
+      border-color: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .toast-message {
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div id="navbar-root" data-include="../components/navbar.html"></div>
+
+  <!-- Banner with wavy bottom -->
+  <div class="banner">
+    <div class="banner-bubble1"></div>
+    <div class="banner-bubble2"></div>
+    <h1>Let’s Start the Conversation</h1>
+    <p></p>
+    <div class="banner-waves">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path fill="white" fill-opacity="0.3" d="M0,64L48,69.3C96,75,192,85,288,80C384,75,480,53,576,53.3C672,53,768,75,864,80C960,85,1056,75,1152,64C1248,53,1344,43,1392,37.3L1440,32L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"></path>
+        <path fill="white" fill-opacity="0.5" d="M0,96L48,90.7C96,85,192,75,288,74.7C384,75,480,85,576,90.7C672,96,768,96,864,90.7C960,85,1056,75,1152,74.7C1248,75,1344,85,1392,90.7L1440,96L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"></path>
+        <path fill="white" fill-opacity="0.9" d="M0,106L48,101.3C96,96,192,85,288,85.3C384,85,480,96,576,101.3C672,107,768,107,864,101.3C960,96,1056,85,1152,85.3C1248,85,1344,96,1392,101.3L1440,106L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"></path>
+      </svg>
+    </div>
+  </div>
+
+  <div class="contact-container">
+    <!-- contact-card is completely stable - no animation on this element -->
+    <div class="contact-card">
+      <!-- Left Info Section with wavy organic background -->
+      <div class="left-panel">
+        <!-- Wavy animated SVG background inside left panel -->
+        <div class="left-wavy-bg">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+            <path fill="rgba(255,255,255,0.12)" fill-opacity="0.5" d="M0,192L48,197.3C96,203,192,213,288,208C384,203,480,181,576,181.3C672,181,768,203,864,208C960,213,1056,203,1152,192C1248,181,1344,171,1392,165.3L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            <path fill="rgba(255,255,255,0.08)" fill-opacity="0.3" d="M0,224L48,218.7C96,213,192,203,288,208C384,213,480,235,576,234.7C672,235,768,213,864,208C960,203,1056,213,1152,224C1248,235,1344,245,1392,250.7L1440,256L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+          </svg>
+        </div>
+        
+        <div class="left-bg-pattern">
+          <svg viewBox="0 0 400 400">
+            <defs>
+              <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1" opacity="0.2"/>
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)"/>
+          </svg>
+        </div>
+        
+        <div class="animated-bg-elements">
+          <div class="animate-scale-rotate" style="position: absolute; top: 2.5rem; left: 2.5rem; width: 8rem; height: 8rem; background: rgba(255,255,255,0.1); border-radius: 50%; filter: blur(24px);"></div>
+          <div class="animate-scale-rotate-reverse" style="position: absolute; bottom: 5rem; right: 2.5rem; width: 6rem; height: 6rem; background: rgba(251,146,60,0.2); border-radius: 50%; filter: blur(20px);"></div>
+          <div class="animate-floatY" style="position: absolute; top: 50%; left: 25%; width: 4rem; height: 4rem; background: rgba(255,255,255,0.05); border-radius: 50%; filter: blur(12px);"></div>
+        </div>
+
+        <div class="content-wrapper">
+          <div class="fade-left">
+            <h2 class="left-title animate-undulation">Let's Build Something Amazing Together</h2>
+            <p class="left-desc">
+              We believe in solving complex business challenges of the converging world using cutting-edge technologies.
+            </p>
+          </div>
+
+          <div class="feature-list">
+            <div class="feature-item fade-left delay-200">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h4>Expert Team</h4>
+                <p>Dedicated professionals ready to help</p>
+              </div>
+            </div>
+            <div class="feature-item fade-left delay-200">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h4>Fast Response</h4>
+                <p>Quick turnaround on all inquiries</p>
+              </div>
+            </div>
+            <div class="feature-item fade-left delay-200">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 2a14 14 0 0 0 0 20 14 14 0 0 0 0-20" />
+                  <path d="M2 12h20" />
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h4>Global Reach</h4>
+                <p>Serving clients worldwide</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-info-list fade-left delay-300">
+            <div class="contact-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-10 7L2 7" />
+              </svg>
+              <a href="mailto:sales@microhub.co.in">sales@microhub.co.in</a>
+            </div>
+            <div class="contact-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.574 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <a href="tel:+917368007363">+91 7368007363</a>
+            </div>
+          </div>
+
+          <div class="deco-ring">
+            <div class="ring-outer">
+              <div class="ring-inner">
+                <div class="ring-dot"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Form Section -->
+      <div class="right-panel">
+        <div class="fade-right">
+          <h3 class="form-title">Send us a Message</h3>
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <input type="text" id="firstName" name="firstName" placeholder="First Name *" class="form-input" required>
+              <input type="text" id="lastName" name="lastName" placeholder="Last Name *" class="form-input" required>
+            </div>
+            <div class="form-row">
+              <input type="email" id="email" name="email" placeholder="Email Address *" class="form-input" required>
+              <input type="text" id="contact" name="contact" placeholder="Contact Number" class="form-input">
+            </div>
+            <textarea id="message" name="message" rows="4" class="form-textarea" placeholder="Let us know how we can help you today"></textarea>
+            <div class="checkbox-group">
+              <input type="checkbox" id="marketing" name="marketing">
+              <label for="marketing">I agree to receive marketing communication from Microhub.</label>
+            </div>
+            <p class="privacy-text">
+              Refer to Microhub's privacy policy to know more about how we maintain privacy about your data.
+            </p>
+            <button type="button" id="sendBtn" class="submit-btn">
+              <span id="btnText">Send Message</span>
+              <span id="btnSpinner" style="display: none;"></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="footer-root" data-include="../components/footer.html"></div>
+
+  <div id="toast" class="toast-message"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/component-loader.js"></script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/animations.js"></script>
+  <script src="../assets/js/forms.js"></script>
+  <script src="../assets/js/enhancements.js"></script>
+  <script>
+    // Frontend demo with validation & toast (no backend) - stable card, no movement
+    const firstName = document.getElementById('firstName');
+    const lastName = document.getElementById('lastName');
+    const email = document.getElementById('email');
+    const contact = document.getElementById('contact');
+    const message = document.getElementById('message');
+    const marketing = document.getElementById('marketing');
+    const sendBtn = document.getElementById('sendBtn');
+    const btnText = document.getElementById('btnText');
+    const btnSpinner = document.getElementById('btnSpinner');
+    const toastEl = document.getElementById('toast');
+
+    function showToast(msg, type = 'info') {
+      toastEl.textContent = msg;
+      toastEl.className = 'toast-message';
+      if (type === 'success') toastEl.classList.add('success');
+      if (type === 'error') toastEl.classList.add('error');
+      toastEl.classList.add('show');
+      setTimeout(() => {
+        toastEl.classList.remove('show');
+      }, 3000);
+    }
+
+    function validateEmail(emailStr) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailStr);
+    }
+
+    let isSubmitting = false;
+
+    function handleSubmit() {
+      if (isSubmitting) return;
+
+      const fName = firstName.value.trim();
+      const lName = lastName.value.trim();
+      const emailVal = email.value.trim();
+
+      if (!fName || !lName || !emailVal) {
+        showToast('Please fill in all required fields.', 'error');
+        return;
+      }
+      if (!validateEmail(emailVal)) {
+        showToast('Please enter a valid email address.', 'error');
+        return;
+      }
+
+      isSubmitting = true;
+      btnText.textContent = 'Submitting...';
+      btnSpinner.style.display = 'inline-block';
+      btnSpinner.className = 'spinner';
+      sendBtn.disabled = true;
+
+      setTimeout(() => {
+        showToast('Form submitted successfully! (Demo — wavy design, stable box)', 'success');
+        
+        firstName.value = '';
+        lastName.value = '';
+        email.value = '';
+        contact.value = '';
+        message.value = '';
+        marketing.checked = false;
+        
+        isSubmitting = false;
+        btnText.textContent = 'Send Message';
+        btnSpinner.style.display = 'none';
+        sendBtn.disabled = false;
+      }, 800);
+    }
+
+    sendBtn.addEventListener('click', handleSubmit);
+    const formInputs = document.querySelectorAll('#contactForm input');
+    formInputs.forEach(input => {
+      input.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          handleSubmit();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

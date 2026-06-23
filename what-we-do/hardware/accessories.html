@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessories — MicroHub</title>
+
+  <!-- Canonical URL (SEO best practice) -->
+  <link rel="canonical" href="https://microhub.in/accessories/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Accessories — MicroHub Business Accessories">
+  <meta property="og:description" content="Monitors, keyboards, mice, hubs, headsets &amp; cables for business, sourced from top brands and delivered across India.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://microhub.in/accessories/">
+
+  <!-- Bootstrap, Fonts, CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Shared Microhub styles -->
+  <link rel="stylesheet" href="../../assets/css/global.css">
+  <link rel="stylesheet" href="../../assets/css/hardware.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="../../assets/images/microhub-icon.png" type="image/png">
+  
+  <style>
+    /* ============================================
+       COLOR SYSTEM - MATCHING AMC PAGE (Primary Indigo)
+    ============================================ */
+    :root {
+      --primary: #4F46E5;
+      --primary-dark: #4338CA;
+      --primary-light: #818CF8;
+      --primary-soft: rgba(79, 70, 229, 0.08);
+      --primary-glow: rgba(79, 70, 229, 0.2);
+      --dark-bg: #0B1120;
+      --surface-white: #FFFFFF;
+      --surface-light: #F8FAFE;
+      --text-dark: #0F172A;
+      --text-muted: #475569;
+      --border-light: rgba(15, 23, 42, 0.06);
+      --shadow-sm: 0 12px 30px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 20px 35px -8px rgba(0, 0, 0, 0.08);
+      --shadow-glow: 0 20px 35px -10px rgba(79, 70, 229, 0.2);
+      --card-rgb: 79, 70, 229;
+      --spotlight-img: url('https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=900&auto=format&fit=crop');
+    }
+
+    /* Section spacing reduced */
+    .section-pad { padding: 3rem 0 !important; }
+    .stats-section { padding: 3rem 0 !important; }
+    .why-laptops-section { padding: 3rem 0 !important; }
+    .pricing-section { padding: 3rem 0 !important; }
+    .testimonials-section { padding: 3rem 0 !important; }
+    .hero-section { padding: 60px 0 30px 0 !important; min-height: 85vh; }
+    .marquee-section { padding: 0.5rem 0 !important; }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(145deg, #0B1120 0%, #111827 100%);
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      left: -10%;
+      width: 80%;
+      height: 120%;
+      background: radial-gradient(ellipse at 20% 40%, rgba(79,70,229,0.12), transparent 60%);
+      pointer-events: none;
+    }
+    .hero-grid-lines {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      opacity: 0.18;
+      background:
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 90px),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.04) 0 1px, transparent 1px 90px);
+      mask-image: radial-gradient(circle at center, #000 0%, #000 44%, transparent 82%);
+      animation: heroGridDrift 22s linear infinite;
+      pointer-events: none;
+    }
+    @keyframes heroGridDrift {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(18px, 12px, 0); }
+    }
+    .hero-bg-orb, .hero-bg-orb--one, .hero-bg-orb--two { display: none; }
+
+    /* CIRCULAR LINES BEHIND HERO IMAGE */
+    .hero-visual-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 500px;
+      width: 100%;
+      overflow: visible;
+    }
+    .circular-lines {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .circle-line {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      border-radius: 50%;
+      border: 1px solid rgba(79, 70, 229, 0.2);
+      transform: translate(-50%, -50%);
+      animation: circleRotate 10s linear infinite;
+    }
+    .circle-line-1 { width: 300px; height: 300px; border-width: 1px; animation-duration: 25s; }
+    .circle-line-2 { width: 450px; height: 450px; border-color: rgba(129, 140, 248, 0.15); animation-duration: 35s; animation-direction: reverse; }
+    .circle-line-3 { width: 600px; height: 600px; border-width: 1.5px; border-color: rgba(79, 70, 229, 0.12); animation-duration: 45s; }
+    .circle-line-4 { width: 750px; height: 750px; border-width: 0.5px; border-style: dashed; border-color: rgba(129, 140, 248, 0.1); animation-duration: 60s; animation-direction: reverse; }
+    .circle-line-5 { width: 900px; height: 900px; border-width: 0.5px; border-color: rgba(79, 70, 229, 0.08); animation-duration: 80s; }
+    @keyframes circleRotate {
+      0% { transform: translate(-50%, -50%) rotate(0deg); }
+      100% { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+    .center-glow {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 180px;
+      height: 180px;
+      transform: translate(-50%, -50%);
+      background: radial-gradient(circle, rgba(79,70,229,0.15), transparent 70%);
+      border-radius: 50%;
+      animation: pulseGlow 3s ease-in-out infinite;
+      pointer-events: none;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.3; transform: translate(-50%, -50%) scale(0.95); }
+      50% { opacity: 0.6; transform: translate(-50%, -50%) scale(1.05); }
+    }
+  .hero-main-img {
+  position: relative;
+  z-index: 2;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.15);
+  /* Add these lines to increase size */
+  max-width: 120%;  /* Increases width beyond container */
+  margin: 0 auto;    /* Centers the image */
+  transform: scale(1.05); /* Scales up by 5% */
+}
+
+/* OR use width specifically */
+.hero-main-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: brightness(0.9) contrast(1.05);
+  /* Add this to make image taller */
+  min-height: 400px;
+  object-fit: cover; /* Maintains aspect ratio while covering area */
+}
+    
+    .hero-main-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(79,70,229,0.15), rgba(0,0,0,0.3));
+      pointer-events: none;
+      border-radius: 28px;
+    }
+    .hero-title {
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+      color: white;
+      margin-bottom: 1rem;
+    }
+    .hero-title-accent {
+      background: linear-gradient(135deg, #FFFFFF, var(--primary-light));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-lead {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.7);
+      max-width: 500px;
+      margin-bottom: 1.5rem;
+    }
+    .hero-proof-list .hero-proof-item { color: rgba(255,255,255,0.6); font-size: 0.8rem; }
+    .hero-mini-card {
+      background: rgba(255,255,255,0.04);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .hero-mini-card strong { color: white; }
+    .hero-mini-card span { color: rgba(255,255,255,0.6); }
+    .hero-secondary-btn {
+      border-color: rgba(255,255,255,0.25);
+      color: white;
+      background: rgba(255,255,255,0.05);
+    }
+    .hero-secondary-btn:hover {
+      border-color: var(--primary-light);
+      background: rgba(79,70,229,0.15);
+      color: white;
+    }
+
+    /* Stats Section */
+    .stats-section {
+      background: linear-gradient(135deg, #0B1120 0%, #0F172A 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .stats-heading {
+      background: linear-gradient(135deg, #FFFFFF 0%, var(--primary-light) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .stat-item {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .stat-number {
+      background: linear-gradient(135deg, #FFFFFF, var(--primary-light));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .stat-label { color: var(--primary-light); }
+
+    /* ========== FAQ SECTION - TWO COLUMN LAYOUT (PERFECT ALIGNMENT) ========== */
+    .faq-section-redesign {
+      background: #F8FAFE;
+      padding: 3rem 0;
+    }
+    .faq-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .faq-header h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #0F172A;
+      margin-bottom: 0.5rem;
+    }
+    .faq-header h2 span { color: var(--primary); }
+    .faq-header p {
+      color: #64748B;
+      font-size: 0.95rem;
+    }
+    .faq-two-column {
+      display: flex;
+      gap: 2.5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    /* Left column - Topics (thinner, perfectly aligned with questions) */
+    .faq-topics {
+      flex: 0 0 180px;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .topic-item {
+      padding: 0.9rem 1rem 0.9rem 1rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #334155;
+      background: white;
+      border-radius: 12px;
+      border: 1px solid #E2E8F0;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .topic-item i {
+      color: var(--primary);
+      font-size: 1rem;
+      width: 20px;
+    }
+    .topic-item:hover {
+      border-color: var(--primary-light);
+      background: #F8FAFE;
+      transform: translateX(3px);
+    }
+    /* Right column - All Questions always visible, same height alignment */
+    .faq-questions {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .faq-item {
+      background: white;
+      border-radius: 16px;
+      border: 1px solid #E2E8F0;
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
+    .faq-item:hover {
+      border-color: var(--primary-light);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+    .faq-question {
+      width: 100%;
+      padding: 1rem 1.3rem;
+      background: white;
+      border: none;
+      text-align: left;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #0F172A;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .faq-question:hover {
+      background: #F8FAFE;
+    }
+    .faq-question i {
+      color: var(--primary);
+      font-size: 1rem;
+      transition: transform 0.2s;
+    }
+    .faq-question.active i {
+      transform: rotate(180deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+      padding: 0 1.3rem;
+      color: #475569;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      border-top: none;
+    }
+    .faq-answer.show {
+      max-height: 300px;
+      padding: 0 1.3rem 1rem 1.3rem;
+      border-top: 1px solid #E2E8F0;
+    }
+    .faq-footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+    }
+    .faq-footer p {
+      color: #64748B;
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .btn-faq-contact {
+      background: var(--primary);
+      color: white;
+      padding: 0.65rem 1.5rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s;
+    }
+    .btn-faq-contact:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      color: white;
+    }
+
+    /* Pricing cards */
+    .pricing-card.featured { border: 2px solid var(--primary); }
+    .pricing-badge { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); }
+    .btn-primary-custom { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); }
+    .btn-outline-custom:hover { border-color: var(--primary); color: var(--primary); }
+    .why-story-index { color: rgba(79,70,229,0.3); }
+    .why-story-meta span::before { background: linear-gradient(135deg, var(--primary), var(--primary-light)); }
+
+    /* CTA Fusion */
+    .cta-fusion {
+      background: linear-gradient(125deg, #4F46E5 0%, #201d5d 100%);
+      border-radius: 40px;
+      padding: 2rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-fusion::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      left: -10%;
+      width: 60%;
+      height: 140%;
+      background: radial-gradient(ellipse at 20% 40%, rgba(255,255,255,0.12), transparent 70%);
+      pointer-events: none;
+    }
+    .cta-fusion h2 {
+      color: white;
+      font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .cta-fusion p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      max-width: 550px;
+    }
+    .btn-fusion-white {
+      background: white;
+      color: var(--primary-dark);
+      border: none;
+      padding: 0.7rem 1.8rem;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+    .btn-fusion-white:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px -8px rgba(0, 0, 0, 0.25);
+      background: #F8FAFF;
+    }
+
+    /* ========== BRAND PARTNER SECTION - DARKER BACKGROUND WITH CREATIVE HOVER ========== */
+    .brand-partner-dark {
+      background: linear-gradient(140deg, #262372 0%, #232144 54%, #2b2a41 100%);
+      padding: 3rem 0;
+    }
+    .brand-partner-dark .section-title {
+      color: white;
+    }
+    .brand-partner-dark .section-title span {
+      color: var(--primary);
+    }
+    .brand-partner-dark .section-desc {
+      color: rgba(255, 255, 255, 0.7);
+    }
+    .brand-partner-dark .partner-logos-row {
+      background: rgba(255, 255, 255, 0.03);
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    .brand-partner-dark .partner-logo-item {
+      position: relative;
+      transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+      overflow: hidden;
+    }
+    /* Creative hover animation - glow border + scale + icon pulse (NO BACKGROUND CHANGE) */
+    .brand-partner-dark .partner-logo-item:hover {
+      transform: translateY(-4px) scale(1.02);
+      border-color: rgba(129, 140, 248, 0.5);
+      box-shadow: 0 8px 25px -8px rgba(79, 70, 229, 0.4);
+    }
+    /* Glowing border effect on hover */
+    .brand-partner-dark .partner-logo-item::before {
+      content: '';
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      right: -2px;
+      bottom: -2px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light), var(--primary));
+      border-radius: inherit;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+      z-index: -1;
+    }
+    .brand-partner-dark .partner-logo-item:hover::before {
+      opacity: 0.3;
+    }
+    /* Icon animation on hover */
+    .brand-partner-dark .partner-logo-item i {
+      transition: all 0.3s ease;
+    }
+    .brand-partner-dark .partner-logo-item:hover i {
+      transform: scale(1.15) rotate(5deg);
+      filter: drop-shadow(0 0 8px rgba(129, 140, 248, 0.5));
+    }
+    /* Text color remains visible */
+    .brand-partner-dark .partner-logo-item span {
+      color: rgba(255, 255, 255, 0.9) !important;
+      transition: color 0.3s ease;
+    }
+    .brand-partner-dark .partner-logo-item:hover span {
+      color: var(--primary-light) !important;
+    }
+    .brand-partner-dark .partner-logo-sep {
+      background: rgba(255, 255, 255, 0.1);
+    }
+    .brand-partner-dark .d-flex .badge-outline-custom {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.15);
+      color: var(--primary-light);
+      transition: all 0.3s ease;
+    }
+    .brand-partner-dark .d-flex .badge-outline-custom:hover {
+      border-color: var(--primary-light);
+      background: rgba(129, 140, 248, 0.1);
+      transform: translateY(-2px);
+    }
+    .partner-logo-item {
+      cursor: default;
+    }
+
+    @media (max-width: 768px) {
+      .faq-two-column {
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+      .faq-topics {
+        flex: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 0.8rem;
+      }
+      .topic-item {
+        justify-content: center;
+      }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+      .hero-visual-stage { min-height: 400px; }
+    }
+    @media (max-width: 576px) {
+      .stats-grid { grid-template-columns: 1fr; }
+      .cta-fusion { padding: 1.5rem; border-radius: 28px; }
+      .btn-fusion-white { width: 100%; justify-content: center; margin-top: 0.8rem; }
+      .faq-question { padding: 0.9rem 1.2rem; font-size: 0.88rem; }
+    }
+  </style>
+</head>
+<body data-site-root="">
+
+<!-- NAVBAR -->
+<div id="navbar-root" data-include="/components/navbar.html"></div>
+
+<!-- HERO SECTION with circular lines -->
+<section class="hero-section">
+  <div class="hero-grid-lines" aria-hidden="true"></div>
+  <div class="container hero-content-shell">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <h1 class="hero-title fade-in-up-2">
+          Business Accessories<br>
+          <span class="hero-title-accent">Built to Perform</span>
+        </h1>
+        <p class="hero-lead fade-in-up-3">
+          Monitors, keyboards, mice, hubs, headsets &amp; cables — everything your team needs to work at full speed, sourced from top brands and delivered across India.
+        </p>
+        <div class="d-flex gap-3 flex-wrap hero-btns fade-in-up-4">
+          <a href="#pricing" class="btn-outline-custom hero-secondary-btn">
+            <i class="bi bi-currency-rupee"></i> View Pricing
+          </a>
+        </div>
+        <div class="hero-proof-list fade-in-up-4">
+          <div class="hero-proof-item"><i class="bi bi-check-circle-fill"></i> Authorized Brand Reseller</div>
+          <div class="hero-proof-item"><i class="bi bi-check-circle-fill"></i> GST invoicing included</div>
+          <div class="hero-proof-item"><i class="bi bi-check-circle-fill"></i> Bulk order discounts</div>
+        </div>
+        <div class="hero-mini-grid fade-in-up-4">
+          <div class="hero-mini-card"><strong>50+</strong><span>Accessory SKUs</span></div>
+          <div class="hero-mini-card"><strong>Top Brands</strong><span>Logitech, Dell &amp; more</span></div>
+          <div class="hero-mini-card"><strong>PAN India</strong><span>Delivery</span></div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="hero-visual-stage fade-in-up-4">
+          <div class="circular-lines">
+            <div class="circle-line circle-line-1"></div>
+            <div class="circle-line circle-line-2"></div>
+            <div class="circle-line circle-line-3"></div>
+            <div class="circle-line circle-line-4"></div>
+            <div class="circle-line circle-line-5"></div>
+            <div class="center-glow"></div>
+          </div>
+          <div class="hero-main-img">
+            <img src="../../assets/images/Hardware/accessories1.jpg" alt="Business Accessories">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE SECTION -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <span class="marquee-item"><i class="bi bi-display"></i> Monitors</span>
+    <span class="marquee-item"><i class="bi bi-keyboard"></i> Keyboards</span>
+    <span class="marquee-item"><i class="bi bi-mouse"></i> Mice</span>
+    <span class="marquee-item"><i class="bi bi-headset"></i> Headsets</span>
+    <span class="marquee-item"><i class="bi bi-usb-plug"></i> USB Hubs</span>
+    <span class="marquee-item"><i class="bi bi-camera-video"></i> Webcams</span>
+    <span class="marquee-item"><i class="bi bi-plug"></i> Docking Stations</span>
+    <span class="marquee-item"><i class="bi bi-battery-charging"></i> Chargers &amp; Cables</span>
+    <span class="marquee-item"><i class="bi bi-patch-check"></i> Logitech MX Series</span>
+    <span class="marquee-item"><i class="bi bi-lightning-charge"></i> Same-Day Dispatch</span>
+    <span class="marquee-item"><i class="bi bi-display"></i> Monitors</span>
+    <span class="marquee-item"><i class="bi bi-keyboard"></i> Keyboards</span>
+    <span class="marquee-item"><i class="bi bi-mouse"></i> Mice</span>
+    <span class="marquee-item"><i class="bi bi-headset"></i> Headsets</span>
+    <span class="marquee-item"><i class="bi bi-usb-plug"></i> USB Hubs</span>
+    <span class="marquee-item"><i class="bi bi-camera-video"></i> Webcams</span>
+    <span class="marquee-item"><i class="bi bi-plug"></i> Docking Stations</span>
+    <span class="marquee-item"><i class="bi bi-battery-charging"></i> Chargers &amp; Cables</span>
+    <span class="marquee-item"><i class="bi bi-patch-check"></i> Logitech MX Series</span>
+    <span class="marquee-item"><i class="bi bi-lightning-charge"></i> Same-Day Dispatch</span>
+  </div>
+</div>
+
+<!-- PRODUCT SPOTLIGHT -->
+<section class="section-pad" id="products" style="background:linear-gradient(180deg,rgba(79,70,229,0.05) 0%,#f8fbff 44%,#ffffff 100%);">
+  <div class="container">
+    <div class="laptops-spotlight reveal" style="background: linear-gradient(140deg, #262372 0%, #232144 54%, #2b2a41 100%);">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5">
+          <h2 class="laptops-spotlight-title">The right tools. The right brands. Delivered ready to use.</h2>
+          <p class="laptops-spotlight-desc">Every accessory Microhub supplies is sourced through authorized channels, backed by OEM warranty, and bundled with a valid GST invoice — so your procurement team stays hassle-free.</p>
+          <div class="spotlight-points">
+            <span><i class="bi bi-check2-circle"></i> Brand authorized supply chain for all SKUs</span>
+            <span><i class="bi bi-check2-circle"></i> OEM warranty &amp; after-sales support included</span>
+            <span><i class="bi bi-check2-circle"></i> GST invoicing and bulk pricing from 5+ units</span>
+          </div>
+          <div class="spotlight-metrics">
+            <div class="spotlight-metric"><strong>50+</strong><span>Accessory SKUs</span></div>
+            <div class="spotlight-metric"><strong>PAN India</strong><span>Delivery coverage</span></div>
+            <div class="spotlight-metric"><strong>2–3yr</strong><span>Warranty options</span></div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="spotlight-visual reveal reveal-delay-2">
+            <div class="spotlight-visual-img" style="background-image:url('../../assets/images/Hardware/accessories2.jpg');background-size:cover;background-position:center;"></div>
+            <div class="spotlight-float-chip"><i class="bi bi-shield-lock"></i> OEM warranted &amp; GST invoiced</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- PRODUCT CARDS -->
+     <!--
+    <div class="row g-4 mt-2" id="products-grid">
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-display"></i></span>
+            <span class="product-highlight-pill">Monitor · Most Popular</span>
+          </div>
+          <h3>Dell 27" 4K USB-C Monitor</h3>
+          <p>IPS panel with 4K resolution, 100% sRGB, and single-cable USB-C connectivity — the go-to productivity display for desk setups.</p>
+          <div class="product-highlight-list">
+            <span>27" 4K IPS</span><span>USB-C 90W</span><span>Height Adjust</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹38,900</span>
+             <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span> 
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-keyboard"></i></span>
+            <span class="product-highlight-pill">Keyboard · Best Seller</span>
+          </div>
+          <h3>Logitech MX Keys for Business</h3>
+          <p>Backlit, multi-device keyboard with smart illumination and comfortable low-profile keys — built for professionals who type all day.</p>
+          <div class="product-highlight-list">
+            <span>Bluetooth &amp; USB</span><span>Multi-OS</span><span>10-day battery</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹9,495</span>
+            <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span> 
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-mouse"></i></span>
+            <span class="product-highlight-pill">Mouse · Top Rated</span>
+          </div>
+          <h3>Logitech MX Master 3S</h3>
+          <p>The ultimate business mouse — MagSpeed scroll wheel, ergonomic design, and app-specific customization that speeds up every workflow.</p>
+          <div class="product-highlight-list">
+            <span>8K DPI</span><span>Bluetooth &amp; USB</span><span>70-day battery</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹8,995</span>
+         <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span> 
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-plug"></i></span>
+            <span class="product-highlight-pill">Docking Station</span>
+          </div>
+          <h3>Dell WD19S USB-C Dock</h3>
+          <p>Single-cable docking for laptops — delivers data, video, and 90W power through one USB-C connection. Supports dual 4K displays.</p>
+          <div class="product-highlight-list">
+            <span>USB-C 90W</span><span>Dual 4K</span><span>Ethernet + Audio</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹14,500</span>
+             <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span> 
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-headset"></i></span>
+            <span class="product-highlight-pill">Headset · Hybrid Work</span>
+          </div>
+          <h3>Jabra Evolve2 55 UC Stereo</h3>
+          <p>Professional ANC headset engineered for calls and deep focus — 3-mic call technology and up to 36 hours of battery life.</p>
+          <div class="product-highlight-list">
+            <span>Active ANC</span><span>36hr Battery</span><span>USB-A &amp; BT</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹22,990</span>
+             <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span> 
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-camera-video"></i></span>
+            <span class="product-highlight-pill">Webcam · 4K</span>
+          </div>
+          <h3>Logitech Brio 4K Pro Webcam</h3>
+          <p>4K Ultra HD streaming with HDR, 5× digital zoom, and Windows Hello facial recognition — the webcam for serious video meetings.</p>
+          <div class="product-highlight-list">
+            <span>4K 30fps</span><span>HDR</span><span>Windows Hello</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹18,995</span>
+            <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span> 
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+-->
+
+
+<!-- STATS SECTION -->
+<section class="stats-section">
+  <div class="container">
+    <h3 class="stats-heading reveal" style="color: var(--primary);">Complete accessory supply, managed by MicroHub.</h3>
+    <p class="stats-subtext reveal">From a single mouse to a 500-seat desk kit — Microhub handles every step of business accessory procurement in India.</p>
+    <div class="stats-grid reveal">
+      <div class="stat-item"><div class="stat-number">50+</div><div class="stat-label">SKUs Available</div><div class="stat-note">Monitors, peripherals, cables, and more.</div></div>
+      <div class="stat-item"><div class="stat-number">Top Brands</div><div class="stat-label">Authorized Supply</div><div class="stat-note">Logitech, Dell, Jabra, Anker &amp; more.</div></div>
+      <div class="stat-item"><div class="stat-number">&lt;24h</div><div class="stat-label">Dispatch SLA</div><div class="stat-note">Stocked and shipped same day.</div></div>
+      <div class="stat-item"><div class="stat-number">3yr</div><div class="stat-label">Warranty Options</div><div class="stat-note">OEM cover on every device.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY MICROHUB FOR ACCESSORIES -->
+<section class="section-pad why-laptops-section">
+  <div class="container">
+    <div class="text-center mb-4 reveal">
+      <h2 class="section-title">The Smartest Way to <span>Equip Every Desk</span></h2>
+      <p class="section-desc mx-auto">Microhub is an authorized reseller for leading accessory brands — we handle procurement, delivery, and long-term support so your team gets the right tools without the procurement headache.</p>
+    </div>
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-5 d-flex">
+        <figure class="why-story-media reveal reveal-delay-1" style="flex:1 1 auto;margin:0;">
+          <img src="../../assets/images/Hardware/accessories3.webp" alt="Business desk accessories setup">
+        </figure>
+      </div>
+      <div class="col-lg-7 d-flex">
+        <div class="why-story-copy reveal reveal-delay-2">
+          <h3 class="why-story-title">From order to desk — we handle the entire accessory experience.</h3>
+          <p class="why-story-lead">Buying accessories at scale means managing dozens of SKUs, brands, and warranties. Microhub simplifies it to a single purchase order, single invoice, and single support relationship.</p>
+          <div class="why-story-list">
+            <article class="why-story-item"><span class="why-story-index">01</span><div class="why-story-body"><h4>Curated brand portfolio</h4><p>We stock only business-grade accessories from brands like Logitech, Dell, Jabra, Anker, and Kensington — vetted for durability, compatibility, and enterprise support.</p></div></article>
+            <article class="why-story-item"><span class="why-story-index">02</span><div class="why-story-body"><h4>Role-based kit recommendations</h4><p>Developers, designers, managers, and remote workers each have different needs. Our team recommends the right monitor, keyboard, and headset per role so you don't over-spec or under-equip.</p></div></article>
+            <article class="why-story-item"><span class="why-story-index">03</span><div class="why-story-body"><h4>Volume pricing &amp; bundle deals</h4><p>Microhub unlocks distributor-level pricing for bulk orders and creates pre-configured desk kits — monitor + keyboard + mouse + hub — at a bundled price that beats buying separately.</p></div></article>
+            <article class="why-story-item"><span class="why-story-index">04</span><div class="why-story-body"><h4>Warranty &amp; replacement support</h4><p>Defective unit? We handle OEM warranty claims and expedited replacements through our partner network — your team never needs to chase a manufacturer's helpline.</p></div></article>
+          </div>
+          <div class="why-story-meta"><span>Authorized Reseller</span><span>PAN India delivery</span><span>OEM warranty included</span></div>
+          <div class="why-story-actions"><a href="/get-started/signup.html" class="btn-primary-custom">Get a Quote <i class="bi bi-arrow-right"></i></a><p>Trusted by Indian product, design, and engineering teams for end-to-end accessory procurement.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section class="section-pad pricing-section" id="pricing">
+  <div class="container">
+    <div class="text-center mb-3 reveal">
+      <h2 class="section-title">Desk Kits, <span>No Hidden Costs</span></h2>
+      <p class="section-desc mx-auto">All kits include GST invoicing and OEM warranty. Mix and match accessories or choose a pre-configured bundle for your team.</p>
+    </div>
+    <div class="pricing-grid reveal">
+      <div class="pricing-card"><div class="pricing-tier">Starter Kit</div><div class="pricing-price">₹8K</div><div class="pricing-sub">per desk</div><div class="pricing-divider"></div><ul class="pricing-features"><li><i class="bi bi-check-circle-fill"></i> Logitech MK295 Combo</li><li><i class="bi bi-check-circle-fill"></i> Silent keyboard &amp; mouse</li><li><i class="bi bi-check-circle-fill"></i> USB receiver included</li><li><i class="bi bi-check-circle-fill"></i> 3-year limited warranty</li><li><i class="bi bi-check-circle-fill"></i> GST invoice</li><li><i class="bi bi-check-circle-fill"></i> Bulk pricing available</li></ul><a href="#" class="btn-outline-custom w-100 justify-content-center">Choose Starter</a></div>
+      <div class="pricing-card"><div class="pricing-tier">Professional Kit</div><div class="pricing-price">₹22K</div><div class="pricing-sub">per desk</div><div class="pricing-divider"></div><ul class="pricing-features"><li><i class="bi bi-check-circle-fill"></i> Logitech MX Keys + MX Master 3S</li><li><i class="bi bi-check-circle-fill"></i> Bluetooth &amp; USB-C connectivity</li><li><i class="bi bi-check-circle-fill"></i> Multi-device pairing</li><li><i class="bi bi-check-circle-fill"></i> 1-year warranty</li><li><i class="bi bi-check-circle-fill"></i> GST invoice</li><li><i class="bi bi-check-circle-fill"></i> Priority support</li></ul><a href="#" class="btn-outline-custom w-100 justify-content-center">Choose Professional</a></div>
+      <div class="pricing-card featured"><div class="pricing-badge">Most Popular</div><div class="pricing-tier">Full Desk Kit</div><div class="pricing-price">₹65K</div><div class="pricing-sub">per desk</div><div class="pricing-divider"></div><ul class="pricing-features"><li><i class="bi bi-check-circle-fill"></i> Dell 27" 4K USB-C Monitor</li><li><i class="bi bi-check-circle-fill"></i> Logitech MX Keys + MX Master 3S</li><li><i class="bi bi-check-circle-fill"></i> Jabra Evolve2 headset</li><li><i class="bi bi-check-circle-fill"></i> Dell USB-C Dock</li><li><i class="bi bi-check-circle-fill"></i> GST invoice &amp; OEM warranty</li><li><i class="bi bi-check-circle-fill"></i> Dedicated account manager</li></ul><a href="#" class="btn-primary-custom w-100 justify-content-center">Choose Full Desk</a></div>
+      <div class="pricing-card"><div class="pricing-tier">Studio Kit</div><div class="pricing-price">₹1.2L+</div><div class="pricing-sub">per desk</div><div class="pricing-divider"></div><ul class="pricing-features"><li><i class="bi bi-check-circle-fill"></i> Dual 32" 4K Monitors</li><li><i class="bi bi-check-circle-fill"></i> MX Keys + MX Master 3S</li><li><i class="bi bi-check-circle-fill"></i> Logitech Brio 4K Webcam</li><li><i class="bi bi-check-circle-fill"></i> Jabra Evolve2 ANC Headset</li><li><i class="bi bi-check-circle-fill"></i> Thunderbolt dock + cables</li><li><i class="bi bi-check-circle-fill"></i> 24/7 dedicated support</li></ul><a href="#" class="btn-outline-custom w-100 justify-content-center">Choose Studio</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section class="section-pad testimonials-section">
+  <div class="container">
+    <div class="text-center mb-4 reveal"><h2 class="section-title">Trusted by <span>India's Best Teams</span></h2></div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1"><div class="testimonial-card"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"Microhub kitted out 150 desks in two weeks — monitors, keyboards, mice, and docks, all delivered in one shipment with a single GST invoice. Saved our procurement team weeks of work."</p><div class="testimonial-author"><div class="testimonial-avatar">AK</div><div><div class="testimonial-name">Ananya Krishnan</div><div class="testimonial-role">Head of IT, Zephyr Health</div></div></div></div></div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2"><div class="testimonial-card"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"We needed 80 full desk kits for our new office. Microhub recommended the right specs per role and delivered everything pre-labelled and warranty-registered. Flawless execution."</p><div class="testimonial-author"><div class="testimonial-avatar">VN</div><div><div class="testimonial-name">Vikram Nair</div><div class="testimonial-role">Operations Lead, Buildfast</div></div></div></div></div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3"><div class="testimonial-card"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"The Jabra headsets and Logitech MX combos Microhub supplied cut our remote team's meeting complaints to zero. The bundle pricing was significantly better than retail."</p><div class="testimonial-author"><div class="testimonial-avatar">DS</div><div><div class="testimonial-name">Deepika Sharma</div><div class="testimonial-role">VP People, Syncloop</div></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND PARTNER BADGE - DARKER BACKGROUND WITH CREATIVE HOVER ANIMATION -->
+<section class="brand-partner-dark" >
+  <div class="container">
+    <div class="text-center mb-4 reveal">
+      <h2 class="section-title">Authorized <span>Brand Reseller</span></h2>
+      <p class="section-desc mx-auto">Every accessory sold by Microhub is genuine, covered by full OEM warranty, and sourced directly through authorized distributor channels.</p>
+    </div>
+    <div class="partner-logos-row reveal reveal-delay-1">
+      <div class="partner-logo-item"><i class="bi bi-mouse" style="font-size:1.8rem;color:#00b4d8"></i><span style="font-weight:700;font-size:1.1rem;letter-spacing:-0.04em">Logitech</span></div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item"><i class="bi bi-display" style="font-size:1.8rem;color:#007db8"></i><span style="font-weight:700;font-size:1.1rem;letter-spacing:-0.04em">Dell</span></div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item"><i class="bi bi-headset" style="font-size:1.8rem;color:#b5121b"></i><span style="font-weight:700;font-size:1.1rem;letter-spacing:-0.04em">Jabra</span></div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item"><i class="bi bi-plug" style="font-size:1.8rem;color:#ff6900"></i><span style="font-weight:700;font-size:1.1rem;letter-spacing:-0.04em">Anker</span></div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item"><i class="bi bi-shield-lock" style="font-size:1.8rem;color:#0d6efd"></i><span style="font-weight:700;font-size:1.1rem;letter-spacing:-0.04em">Kensington</span></div>
+    </div>
+    <div class="d-flex justify-content-center gap-3 flex-wrap mt-3 reveal reveal-delay-2">
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;color:var(--primary-light);transition:all 0.3s ease"><i class="bi bi-patch-check-fill" style="color:var(--primary)"></i> Authorized Reseller</div>
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;color:var(--primary-light);transition:all 0.3s ease"><i class="bi bi-shield-fill-check" style="color:var(--primary)"></i> Full OEM Warranty</div>
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;color:var(--primary-light);transition:all 0.3s ease"><i class="bi bi-award-fill" style="color:var(--primary)"></i> GST Invoice Included</div>
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;color:var(--primary-light);transition:all 0.3s ease"><i class="bi bi-box-seam" style="color:var(--primary)"></i> Bulk Order Discounts</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ SECTION - TWO COLUMN LAYOUT (5 TOPICS ALIGNED WITH 5 QUESTIONS) -->
+<section class="faq-section-redesign">
+  <div class="container">
+    <div class="faq-header">
+      <h2>Frequently Asked <span>Questions</span></h2>
+      <p>Everything you need to know about buying business accessories through MicroHub.</p>
+    </div>
+    <div class="faq-two-column">
+      <!-- Left Column - 5 Topics (perfectly aligned with 5 questions below) -->
+      <div class="faq-topics">
+        <div class="topic-item"><i class="bi bi-patch-check-fill"></i> Authorized Channels</div>
+        <div class="topic-item"><i class="bi bi-box-seam"></i> Bulk Orders</div>
+        <div class="topic-item"><i class="bi bi-shield-check"></i> Warranty & Support</div>
+        <div class="topic-item"><i class="bi bi-percent"></i> Volume Discounts</div>
+        <div class="topic-item"><i class="bi bi-truck"></i> Delivery Timeline</div>
+      </div>
+      
+      <!-- Right Column - 5 Questions & Answers (always visible, same count as topics) -->
+      <div class="faq-questions">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            Are the accessories from authorized channels?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Yes. Microhub is an <strong>authorized reseller</strong> for all brands we carry. Every accessory is genuine, sourced through official distributor channels, and covered by full OEM warranty. You receive a valid GST invoice for every purchase.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            Can I order pre-configured desk kits in bulk?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Absolutely. Microhub offers pre-configured desk kits — monitor, keyboard, mouse, hub, and headset — bundled as a single SKU with a single line item on your invoice. For orders of <strong>10+ desks</strong>, we offer bundle pricing that is significantly better than buying individual products separately.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            How does warranty and support work?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            All products come with full OEM warranty registered to your company at the point of purchase. For any defective unit, Microhub acts as your single point of contact — we manage the warranty claim and expedite a replacement so your team isn't left without a device.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            Do you offer volume discounts for large orders?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Yes. For orders of <strong>10+ units</strong> of any single SKU, we apply distributor-level pricing. For 25+ desks we assign a dedicated account manager, offer phased delivery scheduling, and can pre-label devices with your asset tags before shipment.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            What is the delivery timeline across India?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Microhub ships PAN India with a <strong>same-day dispatch SLA</strong> for all in-stock items. Metro cities typically receive next-day delivery; Tier 2 and Tier 3 cities are delivered within 2–3 business days. For large fleet orders we coordinate with your facilities team to schedule phased deliveries.
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="faq-footer">
+      <p>Still have questions? Our accessories team is happy to help.</p>
+      <a href="../../get-started/signup.html" class="btn-faq-contact">
+        Talk to Sales <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<div style="padding: 0 0 3rem 0;">
+  <div class="container">
+    <div class="cta-fusion">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-md-7">
+          <h2>Kit out every desk with genuine accessories</h2>
+          <p>Get brand-authorized peripherals delivered with a single GST invoice, full OEM warranty, and one dedicated support relationship — from a single desk to a 500-seat office.</p>
+        </div>
+        <div class="col-md-auto mt-3 mt-md-0">
+          <a href="../../get-started/signup.html" class="btn-fusion-white">
+            Get a Quote <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div id="footer-root" data-include="/components/footer.html"></div>
+<button id="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script>
+  // FAQ toggle function - simple collapse/expand
+  function toggleFAQ(button) {
+    const answer = button.nextElementSibling;
+    const isActive = button.classList.contains('active');
+    
+    // Close all other FAQs
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      if (btn !== button && btn.classList.contains('active')) {
+        btn.classList.remove('active');
+        btn.nextElementSibling.classList.remove('show');
+      }
+    });
+    
+    // Toggle current
+    button.classList.toggle('active');
+    answer.classList.toggle('show');
+  }
+  
+  // Open first FAQ by default on page load
+  document.addEventListener('DOMContentLoaded', function() {
+    const firstFaq = document.querySelector('.faq-question');
+    if (firstFaq) {
+      firstFaq.classList.add('active');
+      firstFaq.nextElementSibling.classList.add('show');
+    }
+  });
+</script>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/component-loader.js"></script>
+<script src="../../assets/js/navigation.js"></script>
+<script src="../../assets/js/main.js"></script>
+<script src="../../assets/js/enhancements.js"></script>
+</body>
+</html>

@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Sign Up | MicroHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <link rel="stylesheet" href="../assets/css/footer-styles.css">
+  <link rel="icon" href="../assets/images/microhub-icon.png" type="image/png">
+  <meta name="description" content="Start your 14-day free trial of MicroHub enterprise platform. No credit card required. Instant access to dashboard.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #f9fafb 0%, #ffffff 40%, #eff6ff 100%);
+      min-height: 100vh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    /* ========== ANIMATIONS ========== */
+    @keyframes floatOrb1 {
+      0% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(60px, -40px) scale(1.1); }
+      100% { transform: translate(0px, 0px) scale(1); }
+    }
+    @keyframes floatOrb2 {
+      0% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-50px, 30px) scale(1.15); }
+      100% { transform: translate(0px, 0px) scale(1); }
+    }
+    @keyframes waveFlow {
+      0% { transform: translateX(-10%) translateY(0px); }
+      50% { transform: translateX(10%) translateY(-8px); }
+      100% { transform: translateX(-10%) translateY(0px); }
+    }
+    @keyframes fadeSlideUp {
+      0% { opacity: 0; transform: translateY(20px); filter: blur(2px); }
+      100% { opacity: 1; transform: translateY(0); filter: blur(0); }
+    }
+    @keyframes fadeSlideLeft {
+      0% { opacity: 0; transform: translateX(-25px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes fadeSlideRight {
+      0% { opacity: 0; transform: translateX(25px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+
+    /* Background Orbs */
+    .bg-orb-1 {
+      position: fixed;
+      top: -15%;
+      right: -10%;
+      width: 450px;
+      height: 450px;
+      background: radial-gradient(circle, rgba(59,130,246,0.12), rgba(37,99,235,0.04), transparent);
+      border-radius: 50%;
+      animation: floatOrb1 22s infinite ease-in-out;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .bg-orb-2 {
+      position: fixed;
+      bottom: -15%;
+      left: -10%;
+      width: 480px;
+      height: 480px;
+      background: radial-gradient(circle, rgba(251,146,60,0.1), rgba(249,115,22,0.03), transparent);
+      border-radius: 50%;
+      animation: floatOrb2 25s infinite ease-in-out;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Main Container - fits perfectly without scroll */
+    .register-container {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 1300px;
+      margin: 0 auto;
+      height: auto;
+      max-height: 95vh;
+    }
+
+    /* Card - optimized height */
+    .register-card {
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(2px);
+      border-radius: 2rem;
+      box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.25), 0 8px 20px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid rgba(59,130,246,0.1);
+    }
+
+    @media (min-width: 1024px) {
+      .register-card {
+        flex-direction: row;
+        max-height: 85vh;
+      }
+    }
+
+    /* Left Panel - Features & Benefits */
+    .register-features {
+      background: linear-gradient(145deg, #1e3a8a, #1e40af, #0f2b5c);
+      padding: 1.5rem 2rem;
+      position: relative;
+      overflow: hidden;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .features-bg-wave {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      opacity: 0.12;
+      animation: waveFlow 12s ease-in-out infinite;
+    }
+
+    .features-content {
+      position: relative;
+      z-index: 5;
+      color: white;
+    }
+
+    .logo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      backdrop-filter: blur(8px);
+      padding: 0.4rem 1rem;
+      border-radius: 40px;
+      margin-bottom: 1rem;
+      width: fit-content;
+    }
+    .logo-badge img {
+      height: 40px;
+      width: auto;
+    }
+
+    .features-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 0.4rem;
+      background: linear-gradient(135deg, #fff, #bfdbfe);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .features-subtitle {
+      font-size: 0.85rem;
+      color: #cbdffc;
+      margin-bottom: 1.2rem;
+    }
+
+    .benefits-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      margin: 0.8rem 0;
+    }
+
+    .benefit-item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .benefit-icon {
+      width: 30px;
+      height: 30px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+    }
+
+    .benefit-text {
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .trial-badge {
+      margin-top: 1rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      display: flex;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+    }
+
+    .trial-badge small {
+      font-size: 0.7rem;
+      color: #bfdbfe;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Right Panel - Registration Form - no extra spaces */
+     .logo-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 0.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo-icon-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 14px;
+    }
+
+    .register-form-side {
+      flex: 1.2;
+      padding: 1.2rem 1.8rem;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow-y: auto;
+    }
+
+    /* Custom minimal scrollbar */
+    .register-form-side::-webkit-scrollbar {
+      width: 3px;
+    }
+    .register-form-side::-webkit-scrollbar-track {
+      background: #e2e8f0;
+      border-radius: 10px;
+    }
+    .register-form-side::-webkit-scrollbar-thumb {
+      background: #3b82f6;
+      border-radius: 10px;
+    }
+
+    .form-header {
+      text-align: center;
+      margin-bottom: 0.8rem;
+    }
+
+    .form-icon {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 0.5rem;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .form-icon i {
+      font-size: 24px;
+      color: white;
+    }
+
+    .form-header h2 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 0.1rem;
+    }
+
+    .form-header p {
+      color: #64748b;
+      font-size: 0.75rem;
+    }
+
+    /* Form Grid - tighter spacing */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+    }
+
+    .full-width {
+      grid-column: span 2;
+    }
+
+    .input-group {
+      margin-bottom: 0.5rem;
+    }
+
+    .input-label {
+      display: block;
+      margin-bottom: 0.2rem;
+      font-weight: 600;
+      font-size: 0.75rem;
+      color: #1e293b;
+    }
+
+    .input-label span {
+      color: #ef4444;
+    }
+
+    .input-wrapper {
+      position: relative;
+    }
+
+    .input-wrapper input {
+      width: 100%;
+      padding: 0.6rem 0.85rem;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 0.7rem;
+      font-size: 0.85rem;
+      transition: all 0.2s;
+      background: #fefefe;
+      font-family: inherit;
+    }
+
+    .input-wrapper input:focus {
+      outline: none;
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
+    }
+
+    .input-wrapper input.error {
+      border-color: #ef4444;
+    }
+
+    .password-hint {
+      font-size: 0.65rem;
+      color: #64748b;
+      margin-top: 0.2rem;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .toggle-pwd {
+      position: absolute;
+      right: 0.7rem;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: #94a3b8;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0.3rem 0 0.5rem;
+    }
+
+    .checkbox-group input {
+      width: 14px;
+      height: 14px;
+      accent-color: #2563eb;
+      cursor: pointer;
+    }
+
+    .checkbox-group label {
+      font-size: 0.7rem;
+      color: #475569;
+      cursor: pointer;
+    }
+
+    .checkbox-group a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Signup button - smaller width, centered */
+    .register-btn-wrapper {
+      display: flex;
+      justify-content: center;
+      margin: 0.5rem 0 0.3rem;
+    }
+    .register-btn {
+      background: linear-gradient(95deg, #2563eb, #1d4ed8);
+      color: white;
+      border: none;
+      padding: 0.65rem 1.8rem;
+      border-radius: 2rem;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: auto;
+      min-width: 180px;
+    }
+
+    .register-btn:hover {
+      background: linear-gradient(95deg, #1d4ed8, #1e3a8a);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px -6px rgba(37,99,235,0.4);
+    }
+
+    .register-btn:active {
+      transform: translateY(0);
+    }
+
+    .login-link {
+      text-align: center;
+      margin-top: 0.5rem;
+      font-size: 0.7rem;
+      color: #475569;
+    }
+
+    .login-link a {
+      color: #2563eb;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .error-message {
+      color: #ef4444;
+      font-size: 0.65rem;
+      margin-top: 0.15rem;
+      display: none;
+    }
+
+    .error-message.show {
+      display: block;
+    }
+
+    /* Animation Classes */
+    .fade-left { animation: fadeSlideLeft 0.5s forwards; }
+    .fade-right { animation: fadeSlideRight 0.5s forwards; }
+    .fade-up { animation: fadeSlideUp 0.5s forwards; }
+    .delay-100 { animation-delay: 0.1s; opacity: 0; animation-fill-mode: forwards; }
+    .delay-200 { animation-delay: 0.2s; opacity: 0; animation-fill-mode: forwards; }
+    .delay-300 { animation-delay: 0.3s; opacity: 0; animation-fill-mode: forwards; }
+
+    /* Toast */
+    .toast-custom {
+      position: fixed;
+      bottom: 1rem;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1f2937;
+      backdrop-filter: blur(10px);
+      color: white;
+      padding: 0.6rem 1.5rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      z-index: 1000;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s;
+      white-space: nowrap;
+    }
+    
+    @media (max-width: 560px) {
+      .toast-custom { white-space: normal; max-width: 85%; text-align: center; }
+    }
+    .toast-custom.show { opacity: 1; visibility: visible; }
+    .toast-custom.success { background: #059669; }
+    .toast-custom.error { background: #dc2626; }
+
+    @media (max-width: 900px) {
+      .form-grid { grid-template-columns: 1fr; gap: 0.5rem; }
+      .full-width { grid-column: span 1; }
+      .register-features { display: none; }
+      .register-form-side { padding: 1.2rem; }
+      body { padding: 0.5rem; }
+      .register-container { max-height: 98vh; }
+    }
+
+    @media (min-width: 1024px) and (max-height: 800px) {
+      .register-form-side { padding: 1rem 1.5rem; }
+      .form-header { margin-bottom: 0.5rem; }
+      .form-icon { width: 42px; height: 42px; }
+      .form-icon i { font-size: 20px; }
+      .form-header h2 { font-size: 1.2rem; }
+      .input-group { margin-bottom: 0.4rem; }
+      .benefits-list { gap: 0.5rem; }
+      .register-features { padding: 1.2rem 1.5rem; }
+    }
+
+    .spinner-border {
+      width: 0.85rem;
+      height: 0.85rem;
+      border: 2px solid white;
+      border-top-color: transparent;
+      border-radius: 50%;
+      animation: spin 0.6s linear infinite;
+      display: inline-block;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  
+    /* Site theme alignment: navbar, footer, home colors, and unified card styling. */
+    body {
+      display: block;
+      align-items: initial;
+      justify-content: initial;
+      padding: 0;
+      font-family: var(--font);
+      background: var(--white);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    .bg-orb-1,
+    .bg-orb-2 {
+      display: none;
+    }
+
+    .register-container {
+      max-width: none;
+      max-height: none;
+      padding: 8.5rem 1.5rem 5rem;
+      background: linear-gradient(135deg, #121A24 0%, #0f172a 48%, #2D3D4F 100%);
+    }
+
+    .register-card {
+      max-width: 1100px;
+      margin: 0 auto;
+      border: 1px solid rgba(99, 102, 241, 0.12);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 24px 54px rgba(15, 23, 42, 0.16);
+    }
+
+    .register-features {
+      background: linear-gradient(155deg, var(--primary-dark) 0%, var(--primary) 56%, #1a2332 100%);
+    }
+
+    .features-title,
+    .form-header h2 {
+      letter-spacing: -0.03em;
+    }
+
+    .features-subtitle,
+    .trial-badge small {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .benefit-icon {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+    }
+
+    .register-form-side {
+      background: linear-gradient(180deg, #ffffff 0%, #f8faff 100%);
+    }
+
+    .form-header h2,
+    .input-label {
+      color: var(--dark);
+    }
+
+    .form-header p,
+    .login-link,
+    .checkbox-group label,
+    .password-hint {
+      color: var(--text-light);
+    }
+
+    .input-wrapper input {
+      border-color: var(--border);
+      border-radius: 8px;
+    }
+
+    .input-wrapper input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+    }
+
+    .checkbox-group input {
+      accent-color: var(--primary);
+    }
+
+    .checkbox-group a,
+    .login-link a,
+    .toggle-pwd:hover {
+      color: var(--primary);
+    }
+
+    .register-btn {
+      background: var(--primary);
+      border: 2px solid var(--primary);
+      border-radius: 8px;
+      box-shadow: none;
+    }
+
+    .register-btn:hover {
+      background: var(--primary-dark);
+      border-color: var(--primary-dark);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .toast-custom {
+      border-radius: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .register-container {
+        padding: 7.5rem 1rem 4rem;
+      }
+    }
+
+    /* UI/UX polish: spacing, alignment, and responsive form placement only. */
+    .register-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: auto;
+      padding: clamp(7.5rem, 10vw, 9rem) clamp(1rem, 4vw, 2rem) clamp(4rem, 7vw, 5.5rem);
+    }
+
+    .register-card {
+      width: 100%;
+      max-height: none;
+      min-height: 0;
+      align-items: stretch;
+    }
+
+    .register-features,
+    .register-form-side {
+      min-width: 0;
+    }
+
+    .register-features {
+      padding: clamp(2rem, 4vw, 3rem);
+      justify-content: center;
+    }
+
+    .logo-badge {
+      margin-bottom: 1.35rem;
+      padding: 0;
+    }
+
+    .logo-badge img {
+      height: 42px;
+      max-width: 180px;
+      object-fit: contain;
+    }
+
+    .features-title {
+      max-width: 12ch;
+      margin-bottom: 0.7rem;
+      font-size: clamp(1.7rem, 3vw, 2.35rem);
+      line-height: 1.08;
+    }
+
+    .features-subtitle {
+      margin-bottom: 1.35rem;
+      font-size: 0.94rem;
+      line-height: 1.55;
+    }
+
+    .benefits-list {
+      gap: 0.95rem;
+      margin: 1.2rem 0;
+    }
+
+    .benefit-item {
+      align-items: center;
+    }
+
+    .benefit-icon {
+      flex: 0 0 36px;
+      width: 36px;
+      height: 36px;
+    }
+
+    .benefit-text {
+      line-height: 1.35;
+    }
+
+    .trial-badge {
+      gap: 0.7rem 1rem;
+      margin-top: 1.35rem;
+      padding-top: 1.25rem;
+    }
+
+    .trial-badge small {
+      line-height: 1.35;
+    }
+
+    .register-form-side {
+      justify-content: center;
+      overflow: visible;
+      padding: clamp(1.65rem, 3vw, 2.4rem);
+    }
+
+    .form-header {
+      margin-bottom: 1.05rem;
+    }
+
+    .logo-icon {
+      width: 58px;
+      height: 58px;
+      margin-bottom: 0.75rem;
+    }
+
+    .form-header h2 {
+      margin-bottom: 0.3rem;
+      font-size: clamp(1.35rem, 2vw, 1.65rem);
+      line-height: 1.15;
+    }
+
+    .form-header p {
+      max-width: 34ch;
+      margin: 0 auto;
+      font-size: 0.84rem;
+      line-height: 1.45;
+    }
+
+    .form-grid {
+      gap: 0.85rem 0.9rem;
+      align-items: start;
+    }
+
+    .input-group {
+      margin-bottom: 0;
+      min-width: 0;
+    }
+
+    .input-label {
+      margin-bottom: 0.38rem;
+      line-height: 1.3;
+    }
+
+    .input-wrapper input {
+      min-height: 43px;
+      padding: 0.72rem 0.9rem;
+      line-height: 1.35;
+    }
+
+    .input-wrapper input[type="password"] {
+      padding-right: 2.65rem;
+    }
+
+    .toggle-pwd {
+      right: 0.65rem;
+      width: 32px;
+      height: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+    }
+
+    .password-hint {
+      margin-top: 0.28rem;
+      line-height: 1.3;
+    }
+
+    .error-message {
+      margin-top: 0.22rem;
+      line-height: 1.3;
+    }
+
+    .checkbox-group {
+      align-items: flex-start;
+      gap: 0.55rem;
+      margin: 0.15rem 0 0;
+    }
+
+    .checkbox-group input {
+      flex: 0 0 15px;
+      margin-top: 0.12rem;
+    }
+
+    .checkbox-group label {
+      line-height: 1.45;
+    }
+
+    #termsError {
+      margin-top: -0.4rem !important;
+    }
+
+    .register-btn-wrapper {
+      margin: 1rem 0 0.55rem;
+    }
+
+    .register-btn {
+      min-height: 44px;
+      min-width: 190px;
+      padding: 0.72rem 1.25rem;
+    }
+
+    .login-link {
+      margin-top: 0.65rem;
+      line-height: 1.45;
+    }
+
+    @media (min-width: 1024px) {
+      .register-card {
+        flex-direction: row;
+      }
+
+      .register-features {
+        flex: 0.9 1 340px;
+      }
+
+      .register-form-side {
+        flex: 1.1 1 0;
+      }
+    }
+
+    @media (max-width: 1023.98px) {
+      .register-container {
+        align-items: flex-start;
+      }
+
+      .register-card {
+        max-width: 620px;
+      }
+
+      .register-form-side {
+        padding: 1.8rem;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .register-container {
+        padding: 7rem 1rem 3.5rem;
+      }
+
+      .form-grid {
+        gap: 0.8rem;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .register-container {
+        padding: 7rem 0.85rem 3.25rem;
+      }
+
+      .register-card {
+        border-radius: 16px;
+      }
+
+      .register-form-side {
+        padding: 1.35rem;
+      }
+
+      .form-header {
+        margin-bottom: 0.9rem;
+      }
+
+      .form-header p {
+        font-size: 0.8rem;
+      }
+
+      .register-btn {
+        width: 100%;
+      }
+    }
+
+    /* Hard fixes for auth UI collisions with Bootstrap/shared styles. */
+    .register-features .fade-left,
+    .register-form-side .fade-right,
+    .register-features .delay-100,
+    .register-features .delay-200,
+    .register-features .delay-300,
+    .register-form-side .delay-100 {
+      opacity: 1 !important;
+      transform: none !important;
+      filter: none !important;
+      animation: none !important;
+    }
+
+    .register-form-side .input-group {
+      display: block !important;
+      flex-wrap: initial;
+      align-items: initial;
+      width: 100%;
+    }
+
+    .register-form-side .input-label {
+      display: block;
+      width: 100%;
+    }
+
+    .register-form-side .input-wrapper {
+      display: block;
+      width: 100%;
+    }
+
+    .register-form-side .checkbox-group {
+      display: flex !important;
+      width: 100%;
+    }
+
+    @media (max-width: 560px) {
+      #mh-whatsapp-btn {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="navbar-root" data-include="../components/navbar.html"></div>
+  <div class="bg-orb-1"></div>
+  <div class="bg-orb-2"></div>
+
+  <div class="register-container">
+    <div class="register-card">
+      <!-- Left Panel - Feature Highlights -->
+      <div class="register-features">
+        <svg class="features-bg-wave" viewBox="0 0 1440 320" preserveAspectRatio="none" style="height: 70px;">
+          <path fill="white" fill-opacity="0.2" d="M0,192L48,197.3C96,203,192,213,288,208C384,203,480,181,576,181.3C672,181,768,203,864,208C960,213,1056,203,1152,192C1248,181,1344,171,1392,165.3L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+        </svg>
+        
+        <div class="features-content">
+          <div class="logo-badge">
+            <img src="../assets/images/microhub-white-logo.svg" alt="MicroHub" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+          </div>
+          
+          <h2 class="features-title fade-left delay-100">Start Your Free Trial</h2>
+          <p class="features-subtitle fade-left delay-200">14 days. No credit card required.</p>
+
+          <div class="benefits-list fade-left delay-300">
+            <div class="benefit-item">
+              <div class="benefit-icon"><i class="bi bi-calendar-check"></i></div>
+              <span class="benefit-text">14-day free trial</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon"><i class="bi bi-credit-card"></i></div>
+              <span class="benefit-text">No credit card required</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon"><i class="bi bi-speedometer2"></i></div>
+              <span class="benefit-text">Instant access to dashboard</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon"><i class="bi bi-arrow-up-circle"></i></div>
+              <span class="benefit-text">Upgrade anytime</span>
+            </div>
+          </div>
+
+          <div class="trial-badge">
+            <small><i class="bi bi-shield-check"></i> Enterprise security</small>
+            <small><i class="bi bi-cloud-check"></i> Cloud-native</small>
+            <small><i class="bi bi-headset"></i> 24/7 Support</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Panel - Registration Form (no extra spaces) -->
+      <div class="register-form-side">
+        <div class="form-header fade-right">
+          <div class="logo-icon">
+              <img src="../assets/images/microhub-icon.png" alt="MicroHub Icon" class="logo-icon-img" onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div style="display: none; width: 56px; height: 56px; background: linear-gradient(135deg, #2563eb, #1d4ed8); border-radius: 14px; align-items: center; justify-content: center;">
+                <i class="bi bi-lightning-charge-fill" style="font-size: 28px; color: white;"></i>
+              </div>
+              </div>
+          <h2>Create your account</h2>
+          <p>Join 10,000+ businesses transforming with MicroHub</p>
+        </div>
+
+        <form id="registerForm" class="fade-right delay-100">
+          <div class="form-grid">
+            <div class="input-group full-width">
+              <label class="input-label">Company Name <span>*</span></label>
+              <div class="input-wrapper">
+                <input type="text" id="companyName" placeholder="Your Company" required>
+              </div>
+              <div class="error-message" id="companyError">Company name is required</div>
+            </div>
+
+            <div class="input-group full-width">
+              <label class="input-label">Your Name <span>*</span></label>
+              <div class="input-wrapper">
+                <input type="text" id="fullName" placeholder="John Doe" required>
+              </div>
+              <div class="error-message" id="nameError">Full name is required</div>
+            </div>
+
+            <div class="input-group full-width">
+              <label class="input-label">Email Address <span>*</span></label>
+              <div class="input-wrapper">
+                <input type="email" id="email" placeholder="you@example.com" required>
+              </div>
+              <div class="error-message" id="emailError">Valid email is required</div>
+            </div>
+
+            <div class="input-group">
+              <label class="input-label">Password <span>*</span></label>
+              <div class="input-wrapper">
+                <input type="password" id="password" placeholder="Min 8 characters" required>
+                <button type="button" class="toggle-pwd" data-target="password">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+              <div class="password-hint"><i class="bi bi-info-circle"></i> Minimum 8 characters</div>
+              <div class="error-message" id="passwordError">Password must be at least 8 characters</div>
+            </div>
+
+            <div class="input-group">
+              <label class="input-label">Confirm Password <span>*</span></label>
+              <div class="input-wrapper">
+                <input type="password" id="confirmPassword" placeholder="Re-enter password" required>
+                <button type="button" class="toggle-pwd" data-target="confirmPassword">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+              <div class="error-message" id="confirmError">Passwords do not match</div>
+            </div>
+
+            <div class="input-group full-width">
+              <label class="input-label">Phone (Optional)</label>
+              <div class="input-wrapper">
+                <input type="tel" id="phone" placeholder="+1 234 567 8900">
+              </div>
+            </div>
+
+            <div class="checkbox-group full-width">
+              <input type="checkbox" id="termsCheckbox" required>
+              <label for="termsCheckbox">
+                I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+              </label>
+            </div>
+            <div class="error-message full-width" id="termsError" style="margin-top: -3px;">You must accept the terms</div>
+          </div>
+
+          <div class="register-btn-wrapper">
+            <button type="submit" class="register-btn" id="registerBtn">
+              <span id="btnText">Start Free Trial</span>
+              <i class="bi bi-arrow-right" id="btnIcon"></i>
+              <span id="btnSpinner" style="display:none;" class="spinner-border spinner-border-sm"></span>
+            </button>
+          </div>
+
+          <div class="login-link">
+            Already have an account? <a href="login.html">Login here</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div id="footer-root" data-include="../components/footer.html"></div>
+
+  <div id="customToast" class="toast-custom"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/component-loader.js"></script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/animations.js"></script>
+  <script src="../assets/js/forms.js"></script>
+  <script src="../assets/js/enhancements.js"></script>
+  <script>
+    // DOM elements
+    const companyInput = document.getElementById('companyName');
+    const nameInput = document.getElementById('fullName');
+    const emailInput = document.getElementById('email');
+    const passwordInput = document.getElementById('password');
+    const confirmInput = document.getElementById('confirmPassword');
+    const phoneInput = document.getElementById('phone');
+    const termsCheck = document.getElementById('termsCheckbox');
+    const registerBtn = document.getElementById('registerBtn');
+    const btnText = document.getElementById('btnText');
+    const btnIcon = document.getElementById('btnIcon');
+    const btnSpinner = document.getElementById('btnSpinner');
+    const toastEl = document.getElementById('customToast');
+
+    // Error elements
+    const companyError = document.getElementById('companyError');
+    const nameError = document.getElementById('nameError');
+    const emailError = document.getElementById('emailError');
+    const passwordError = document.getElementById('passwordError');
+    const confirmError = document.getElementById('confirmError');
+    const termsError = document.getElementById('termsError');
+
+    function showToast(msg, type = 'info') {
+      toastEl.textContent = msg;
+      toastEl.className = 'toast-custom';
+      if (type === 'success') toastEl.classList.add('success');
+      if (type === 'error') toastEl.classList.add('error');
+      toastEl.classList.add('show');
+      setTimeout(() => toastEl.classList.remove('show'), 3000);
+    }
+
+    function validateEmail(email) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+
+    function hideAllErrors() {
+      [companyError, nameError, emailError, passwordError, confirmError, termsError].forEach(err => {
+        err.classList.remove('show');
+      });
+      [companyInput, nameInput, emailInput, passwordInput, confirmInput].forEach(inp => {
+        inp.classList.remove('error');
+      });
+    }
+
+    let isSubmitting = false;
+
+    async function handleRegister(e) {
+      e.preventDefault();
+      if (isSubmitting) return;
+      hideAllErrors();
+
+      const company = companyInput.value.trim();
+      const fullName = nameInput.value.trim();
+      const email = emailInput.value.trim();
+      const password = passwordInput.value;
+      const confirm = confirmInput.value;
+      const termsAccepted = termsCheck.checked;
+
+      let hasError = false;
+
+      if (!company) {
+        companyError.classList.add('show');
+        companyInput.classList.add('error');
+        hasError = true;
+      }
+      if (!fullName) {
+        nameError.classList.add('show');
+        nameInput.classList.add('error');
+        hasError = true;
+      }
+      if (!email || !validateEmail(email)) {
+        emailError.classList.add('show');
+        emailInput.classList.add('error');
+        hasError = true;
+      }
+      if (!password || password.length < 8) {
+        passwordError.classList.add('show');
+        passwordInput.classList.add('error');
+        hasError = true;
+      }
+      if (password !== confirm) {
+        confirmError.classList.add('show');
+        confirmInput.classList.add('error');
+        hasError = true;
+      }
+      if (!termsAccepted) {
+        termsError.classList.add('show');
+        hasError = true;
+      }
+
+      if (hasError) {
+        showToast('Please fix the errors above', 'error');
+        return;
+      }
+
+      isSubmitting = true;
+      btnText.textContent = 'Creating...';
+      btnIcon.style.display = 'none';
+      btnSpinner.style.display = 'inline-block';
+      registerBtn.disabled = true;
+
+      setTimeout(() => {
+        showToast('🎉 Account created! Welcome to MicroHub. (Demo)', 'success');
+        
+        companyInput.value = '';
+        nameInput.value = '';
+        emailInput.value = '';
+        passwordInput.value = '';
+        confirmInput.value = '';
+        phoneInput.value = '';
+        termsCheck.checked = false;
+
+        btnText.textContent = 'Start Free Trial';
+        btnIcon.style.display = 'inline-block';
+        btnSpinner.style.display = 'none';
+        registerBtn.disabled = false;
+        isSubmitting = false;
+      }, 1000);
+    }
+
+    // Toggle password visibility
+    document.querySelectorAll('.toggle-pwd').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const targetId = this.getAttribute('data-target');
+        const targetInput = document.getElementById(targetId);
+        if (targetInput) {
+          const type = targetInput.type === 'password' ? 'text' : 'password';
+          targetInput.type = type;
+          const icon = this.querySelector('i');
+          if (type === 'text') {
+            icon.classList.remove('bi-eye');
+            icon.classList.add('bi-eye-slash');
+          } else {
+            icon.classList.remove('bi-eye-slash');
+            icon.classList.add('bi-eye');
+          }
+        }
+      });
+    });
+
+    registerBtn.addEventListener('click', handleRegister);
+
+    const formInputs = ['companyName', 'fullName', 'email', 'password', 'confirmPassword', 'phone'];
+    formInputs.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.addEventListener('keypress', (e) => {
+          if (e.key === 'Enter') handleRegister(e);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

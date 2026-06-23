@@ -1,0 +1,164 @@
+<nav class="navbar-custom" id="navbar">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between">
+      <a href="/index.html" class="nav-logo">
+        <img src="/assets/images/microhub-white-logo.svg" alt="Microhub" class="nav-logo-img">
+      </a>
+
+      <div class="nav-links-desktop d-flex align-items-center gap-1">
+        <div class="nav-item-regular">
+          <a href="/who-we-are.html" class="nav-link-custom" data-nav-section="who-we-are">Who We Are</a>
+        </div>
+ 
+        <div class="nav-item-mega position-relative">
+          <button class="nav-link-custom border-0 bg-transparent" data-mega="what-we-do" data-nav-section="what-we-do" id="mega-trigger">
+            What We Do <i class="bi bi-chevron-down" id="mega-chevron" style="font-size:11px;transition:transform 0.3s"></i>
+          </button>
+        </div>
+
+        <div class="has-dropdown position-relative">
+          <button class="nav-link-custom border-0 bg-transparent" data-nav-section="insights">
+            Insights <i class="bi bi-chevron-down" style="font-size:11px"></i>
+          </button>
+          <div class="dropdown-custom" style="min-width:200px">
+            <a href="/insights/blog.html"><i class="bi bi-journal-text"></i> Blog</a>
+            <a href="/insights/pricing.html"><i class="bi bi-tag"></i> Pricing</a>
+          </div>
+        </div>
+ <a href="../get-started/contact.html" class="nav-link-custom" data-nav-section="contact">
+    Contact
+  </a>
+        <a href="/get-started/login.html" class="nav-link-custom nav-cta border-0 d-flex align-items-center gap-2 ms-2">
+          Login <i class="bi bi-box-arrow-in-right"></i>
+        </a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mega-menu" id="mega-menu">
+  <div class="container">
+    <div class="row g-0">
+      <div class="col-lg-4 pe-4" style="border-right:1px solid var(--border)">
+        <div class="mega-col-title"><i class="bi bi-code-square me-2"></i>Software Solutions</div>
+        <!-- <a class="mega-link" href="/what-we-do/solutions/crm.html"><i class="bi bi-people"></i> CRM System</a> -->
+        <a class="mega-link" href="/what-we-do/solutions/ticketing.html"><i class="bi bi-ticket"></i> Ticketing System</a>
+        <a class="mega-link" href="/what-we-do/solutions/inventory.html"><i class="bi bi-box-seam"></i> Inventory Management</a>
+        <a class="mega-link" href="/what-we-do/solutions/hr-payroll.html"><i class="bi bi-person-badge"></i> HR / Payroll</a>
+        <a class="mega-link" href="/what-we-do/solutions/biometric-verification.html"><i class="bi bi-person-bounding-box"></i> Biometric Verification</a>
+        <a class="mega-link" href="/what-we-do/solutions/task-management.html"><i class="bi bi-check2-square"></i> Task Management</a>
+        <a class="mega-link" href="/what-we-do/solutions/financial.html"><i class="bi bi-currency-rupee"></i> Financial Management</a>
+         <a class="mega-link" href="/what-we-do/solutions/erp-apps.html"><i class="bi bi-grid-3x3-gap"></i> ERP Applications</a>
+           <a class="mega-link" href="/what-we-do/solutions/web-dev.html"><i class="bi bi-globe"></i> Website Development</a>
+      </div>
+
+      <div class="col-lg-4 px-4" style="border-right:1px solid var(--border)">
+        <div class="mega-col-title"><i class="bi bi-server me-2"></i>Infrastructure Services</div>
+        <a class="mega-link" href="/what-we-do/services/it-setup.html"><i class="bi bi-pc-display"></i> Infrastructure Services</a>
+        <a class="mega-link" href="/what-we-do/services/networking.html"><i class="bi bi-diagram-3"></i> Networking Solutions</a>
+        <a class="mega-link" href="/what-we-do/services/servers.html"><i class="bi bi-hdd-rack"></i> Server Setup</a>
+        <a class="mega-link" href="/what-we-do/services/amc.html"><i class="bi bi-shield-check"></i> AMC Maintenance</a>
+        <a class="mega-link" href="/what-we-do/services/support.html"><i class="bi bi-headset"></i> Remote Technical Support</a>
+        <a class="mega-link" href="/what-we-do/services/cybersecurity.html"><i class="bi bi-shield-lock"></i> Cybersecurity</a>
+      
+       
+      </div>
+
+      <div class="col-lg-4 ps-4">
+        <div class="mega-col-title"><i class="bi bi-laptop me-2"></i>Hardware Solutions</div>
+        <a class="mega-link" href="/what-we-do/hardware/laptops.html"><i class="bi bi-laptop"></i> Laptops</a>
+        <a class="mega-link" href="/what-we-do/hardware/desktops.html"><i class="bi bi-pc-display-horizontal"></i> Desktops</a>
+        <a class="mega-link" href="/what-we-do/hardware/smartphones.html"><i class="bi bi-phone"></i> Smartphones</a>
+        <a class="mega-link" href="/what-we-do/hardware/mac.html"><i class="bi bi-apple"></i> Mac Devices</a>
+        <a class="mega-link" href="/what-we-do/hardware/printers.html"><i class="bi bi-printer"></i> Printers</a>
+        <a class="mega-link" href="/what-we-do/hardware/networking.html"><i class="bi bi-router"></i> Networking Hardware</a>
+        <a class="mega-link" href="/what-we-do/hardware/accessories.html"><i class="bi bi-plug"></i> Accessories</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-menu-close" id="mob-close-btn" aria-label="Close menu" type="button">
+    <i class="bi bi-x-lg"></i>
+  </button>
+
+  <a href="/index.html" class="mob-link"><i class="bi bi-house" style="color:var(--primary-light);margin-right:0.6rem;font-size:15px"></i>Home</a>
+  <a href="/who-we-are.html" class="mob-link"><i class="bi bi-building" style="color:var(--primary-light);margin-right:0.6rem;font-size:15px"></i>Who We Are</a>
+
+  <button class="mob-link mob-toggle mob-parent-toggle d-flex justify-content-between align-items-center w-100 bg-transparent border-0 text-start" id="mob-whatwedo-toggle" data-target="mob-whatwedo-sub" type="button">
+    <span><i class="bi bi-grid-3x3-gap" style="color:var(--primary-light);margin-right:0.6rem;font-size:15px"></i>What We Do</span>
+    <i class="bi bi-chevron-down mob-parent-chevron" style="font-size:13px;transition:transform 0.3s"></i>
+  </button>
+
+  <div class="mob-sub mob-parent-sub" id="mob-whatwedo-sub" style="max-height:0;overflow:hidden;transition:max-height 0.4s ease">
+    <div style="padding:0.5rem 0">
+      <button class="mob-section-toggle" id="mob-software-toggle">
+        <span style="display:flex;align-items:center;gap:0.5rem"><i class="bi bi-code-square"></i> Software Solutions</span>
+        <i class="bi bi-chevron-right toggle-chevron"></i>
+      </button>
+      <div class="mob-section-body" id="mob-software-body" style="max-height:0;overflow:hidden;transition:max-height 0.35s ease">
+        <!-- <a href="/what-we-do/solutions/crm.html"><i class="bi bi-people"></i> CRM System</a> -->
+        <a href="/what-we-do/solutions/ticketing.html"><i class="bi bi-ticket"></i> Ticketing System</a>
+        <a href="/what-we-do/solutions/inventory.html"><i class="bi bi-box-seam"></i> Inventory Management</a>
+        <a href="/what-we-do/solutions/hr-payroll.html"><i class="bi bi-person-badge"></i> HR / Payroll</a>
+        <a href="/what-we-do/solutions/biometric-verification.html"><i class="bi bi-person-bounding-box"></i> Biometric Verification</a>
+        <a href="/what-we-do/solutions/task-management.html"><i class="bi bi-check2-square"></i> Task Management</a>
+        <a href="/what-we-do/solutions/financial.html"><i class="bi bi-currency-rupee"></i> Financial Management</a>
+           <a href="/what-we-do/solutions/erp-apps.html"><i class="bi bi-grid-3x3-gap"></i> ERP Applications</a>
+           <a href="/what-we-do/solutions/web-dev.html"><i class="bi bi-globe"></i> Web Development</a>
+      </div>
+
+      <button class="mob-section-toggle" id="mob-services-toggle">
+        <span style="display:flex;align-items:center;gap:0.5rem"><i class="bi bi-server"></i> IT Infrastructure</span>
+        <i class="bi bi-chevron-right toggle-chevron"></i>
+      </button>
+      <div class="mob-section-body" id="mob-services-body" style="max-height:0;overflow:hidden;transition:max-height 0.35s ease">
+        <a href="/what-we-do/services/it-setup.html"><i class="bi bi-pc-display"></i> Infrastructure Services</a>
+        <a href="/what-we-do/services/networking.html"><i class="bi bi-diagram-3"></i> Networking Solutions</a>
+        <a href="/what-we-do/services/servers.html"><i class="bi bi-hdd-rack"></i> Server Setup</a>
+        <a href="/what-we-do/services/amc.html"><i class="bi bi-shield-check"></i> AMC Maintenance</a>
+        <a href="/what-we-do/services/support.html"><i class="bi bi-headset"></i> Remote Support</a>
+        <a href="/what-we-do/services/cybersecurity.html"><i class="bi bi-shield-lock"></i> Cybersecurity</a>
+        
+     
+      </div>
+
+      <button class="mob-section-toggle" id="mob-hardware-toggle">
+        <span style="display:flex;align-items:center;gap:0.5rem"><i class="bi bi-laptop"></i> Hardware Solutions</span>
+        <i class="bi bi-chevron-right toggle-chevron"></i>
+      </button>
+      <div class="mob-section-body" id="mob-hardware-body" style="max-height:0;overflow:hidden;transition:max-height 0.35s ease">
+        <a href="/what-we-do/hardware/laptops.html"><i class="bi bi-laptop"></i> Laptops</a>
+        <a href="/what-we-do/hardware/desktops.html"><i class="bi bi-pc-display-horizontal"></i> Desktops</a>
+        <a href="/what-we-do/hardware/smartphones.html"><i class="bi bi-phone"></i> Smartphones</a>
+        <a href="/what-we-do/hardware/mac.html"><i class="bi bi-apple"></i> Mac Devices</a>
+        <a href="/what-we-do/hardware/printers.html"><i class="bi bi-printer"></i> Printers</a>
+        <a href="/what-we-do/hardware/networking.html"><i class="bi bi-router"></i> Networking Hardware</a>
+        <a href="/what-we-do/hardware/accessories.html"><i class="bi bi-plug"></i> Accessories</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="mob-link mob-toggle mob-parent-toggle d-flex justify-content-between align-items-center w-100 bg-transparent border-0 text-start" data-target="mob-insights-sub" type="button">
+    <span><i class="bi bi-journal-text" style="color:var(--primary-light);margin-right:0.6rem;font-size:15px"></i>Insights</span>
+    <i class="bi bi-chevron-down mob-parent-chevron" style="font-size:13px;transition:transform 0.3s"></i>
+  </button>
+  <div class="mob-sub mob-parent-sub" id="mob-insights-sub" style="max-height:0;overflow:hidden;transition:max-height 0.35s ease">
+    <a href="/insights/blog.html" style="display:flex;align-items:center;gap:0.6rem;color:rgba(255,255,255,0.65);padding:0.45rem 0"><i class="bi bi-journal-text" style="color:var(--primary-light)"></i> Blog</a>
+    <a href="/insights/pricing.html" style="display:flex;align-items:center;gap:0.6rem;color:rgba(255,255,255,0.65);padding:0.45rem 0"><i class="bi bi-tag" style="color:var(--primary-light)"></i> Pricing</a>
+  </div>
+  <a href="../get-started/contact.html" class="nav-link-custom" data-nav-section="contact">
+    Contact
+  </a>
+  <div style="margin-top:1.5rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,0.08);display:flex;flex-direction:column;gap:0.75rem">
+    <a href="../get-started/login.html" class="mob-link" style="border-bottom:none;padding:0"><i class="bi bi-box-arrow-in-right" style="color:var(--primary-light);margin-right:0.6rem;font-size:15px"></i>Login</a>
+    <!-- <a href="https://repair.microhub.in/register" style="display:inline-flex;align-items:center;gap:0.5rem;background:var(--primary);color:var(--white);padding:0.7rem 1.5rem;border-radius:8px;font-weight:600;font-size:0.95rem;margin-top:0.25rem">
+      <i class="bi bi-rocket-takeoff"></i> Get Started Free
+    </a> -->
+  </div>
+</div>

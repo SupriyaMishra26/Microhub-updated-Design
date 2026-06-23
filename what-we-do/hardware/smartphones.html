@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Smartphones — MicroHub</title>
+
+  <!-- Canonical URL (SEO best practice) -->
+  <link rel="canonical" href="https://microhub.in/smartphones/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Business Smartphones — MicroHub Enterprise Mobility">
+  <meta property="og:description" content="Enterprise‑grade business smartphones with MDM, long‑life support, and secure device management across India.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://microhub.in/smartphones/">
+
+  <!-- Bootstrap, Fonts, CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Shared Microhub styles -->
+  <link rel="stylesheet" href="../../assets/css/global.css">
+  <link rel="stylesheet" href="../../assets/css/hardware.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="../../assets/images/microhub-icon.png" type="image/png">
+
+  <style>
+    /* ============================================
+       COLOR SYSTEM - MATCHING PRINTERS/NETWORKING PAGE (Primary Indigo)
+    ============================================ */
+    :root {
+      --primary: #4F46E5;
+      --primary-dark: #4338CA;
+      --primary-light: #818CF8;
+      --primary-soft: rgba(79, 70, 229, 0.08);
+      --primary-glow: rgba(79, 70, 229, 0.2);
+      --dark-bg: #0B1120;
+      --surface-white: #FFFFFF;
+      --surface-light: #F8FAFE;
+      --text-dark: #0F172A;
+      --text-muted: #475569;
+      --border-light: rgba(15, 23, 42, 0.06);
+      --shadow-sm: 0 12px 30px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 20px 35px -8px rgba(0, 0, 0, 0.08);
+      --shadow-glow: 0 20px 35px -10px rgba(79, 70, 229, 0.2);
+      --card-rgb: 79, 70, 229;
+    }
+
+    /* Section spacing */
+    .section-pad { padding: 3rem 0 !important; }
+    .stats-section { padding: 3rem 0 !important; }
+    .why-laptops-section { padding: 3rem 0 !important; }
+    .pricing-section { padding: 3rem 0 !important; }
+    .testimonials-section { padding: 3rem 0 !important; }
+    .hero-section { padding: 60px 0 30px 0 !important; min-height: 85vh; }
+    .marquee-section { padding: 0.5rem 0 !important; }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(145deg, #0B1120 0%, #111827 100%);
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      left: -10%;
+      width: 80%;
+      height: 120%;
+      background: radial-gradient(ellipse at 20% 40%, rgba(79,70,229,0.12), transparent 60%);
+      pointer-events: none;
+    }
+    .hero-bg-orb, .hero-bg-orb--one, .hero-bg-orb--two { display: none; }
+    .hero-grid-lines {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      opacity: 0.18;
+      background:
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 90px),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.04) 0 1px, transparent 1px 90px);
+      mask-image: radial-gradient(circle at center, #000 0%, #000 44%, transparent 82%);
+      animation: heroGridDrift 22s linear infinite;
+      pointer-events: none;
+    }
+    @keyframes heroGridDrift {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(18px, 12px, 0); }
+    }
+
+    /* Hero Visual Stage with circular lines */
+    .hero-visual-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 500px;
+      width: 100%;
+      overflow: visible;
+    }
+    .circular-lines {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .circle-line {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      border-radius: 50%;
+      border: 1px solid rgba(79, 70, 229, 0.2);
+      transform: translate(-50%, -50%);
+      animation: circleRotate 10s linear infinite;
+    }
+    .circle-line-1 { width: 300px; height: 300px; border-width: 1px; animation-duration: 25s; }
+    .circle-line-2 { width: 450px; height: 450px; border-color: rgba(129, 140, 248, 0.15); animation-duration: 35s; animation-direction: reverse; }
+    .circle-line-3 { width: 600px; height: 600px; border-width: 1.5px; border-color: rgba(79, 70, 229, 0.12); animation-duration: 45s; }
+    .circle-line-4 { width: 750px; height: 750px; border-width: 0.5px; border-style: dashed; border-color: rgba(129, 140, 248, 0.1); animation-duration: 60s; animation-direction: reverse; }
+    .circle-line-5 { width: 900px; height: 900px; border-width: 0.5px; border-color: rgba(79, 70, 229, 0.08); animation-duration: 80s; }
+    @keyframes circleRotate {
+      0% { transform: translate(-50%, -50%) rotate(0deg); }
+      100% { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+    .center-glow {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 180px;
+      height: 180px;
+      transform: translate(-50%, -50%);
+      background: radial-gradient(circle, rgba(79,70,229,0.15), transparent 70%);
+      border-radius: 50%;
+      animation: pulseGlow 3s ease-in-out infinite;
+      pointer-events: none;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.3; transform: translate(-50%, -50%) scale(0.95); }
+      50% { opacity: 0.6; transform: translate(-50%, -50%) scale(1.05); }
+    }
+    .hero-main-img {
+  position: relative;
+  z-index: 2;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.15);
+  /* Add these lines to increase size */
+  max-width: 120%;  /* Increases width beyond container */
+  margin: 0 auto;    /* Centers the image */
+  transform: scale(1.05); /* Scales up by 5% */
+}
+
+/* OR use width specifically */
+.hero-main-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: brightness(0.9) contrast(1.05);
+  /* Add this to make image taller */
+  min-height: 400px;
+  object-fit: cover; /* Maintains aspect ratio while covering area */
+}
+    .hero-main-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(79,70,229,0.15), rgba(0,0,0,0.3));
+      pointer-events: none;
+      border-radius: 28px;
+    }
+    .hero-title {
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+      color: white;
+      margin-bottom: 1rem;
+    }
+    .hero-title-accent {
+      background: linear-gradient(135deg, #FFFFFF, var(--primary-light));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-lead {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.7);
+      max-width: 500px;
+      margin-bottom: 1.5rem;
+    }
+    .hero-proof-list .hero-proof-item { color: rgba(255,255,255,0.6); font-size: 0.8rem; }
+    .hero-mini-card {
+      background: rgba(255,255,255,0.04);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .hero-mini-card strong { color: white; }
+    .hero-mini-card span { color: rgba(255,255,255,0.6); }
+    .hero-secondary-btn {
+      border-color: rgba(255,255,255,0.25);
+      color: white;
+      background: rgba(255,255,255,0.05);
+    }
+    .hero-secondary-btn:hover {
+      border-color: var(--primary-light);
+      background: rgba(79,70,229,0.15);
+      color: white;
+    }
+
+    /* Stats Section */
+    .stats-section {
+      background: linear-gradient(135deg, #0B1120 0%, #0F172A 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .stats-heading {
+      background: linear-gradient(135deg, #FFFFFF 0%, var(--primary-light) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .stat-item {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .stat-number {
+      background: linear-gradient(135deg, #FFFFFF, var(--primary-light));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .stat-label { color: var(--primary-light); }
+
+    /* ========== FAQ SECTION - TWO COLUMN LAYOUT ========== */
+    .faq-section-redesign {
+      background: #F8FAFE;
+      padding: 3rem 0;
+    }
+    .faq-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .faq-header h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #0F172A;
+      margin-bottom: 0.5rem;
+    }
+    .faq-header h2 span { color: var(--primary); }
+    .faq-header p {
+      color: #64748B;
+      font-size: 0.95rem;
+    }
+    .faq-two-column {
+      display: flex;
+      gap: 2.5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .faq-topics {
+      flex: 0 0 180px;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .topic-item {
+      padding: 0.9rem 1rem 0.9rem 1rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #334155;
+      background: white;
+      border-radius: 12px;
+      border: 1px solid #E2E8F0;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .topic-item i {
+      color: var(--primary);
+      font-size: 1rem;
+      width: 20px;
+    }
+    .topic-item:hover {
+      border-color: var(--primary-light);
+      background: #F8FAFE;
+      transform: translateX(3px);
+    }
+    .faq-questions {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .faq-item {
+      background: white;
+      border-radius: 16px;
+      border: 1px solid #E2E8F0;
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
+    .faq-item:hover {
+      border-color: var(--primary-light);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+    .faq-question {
+      width: 100%;
+      padding: 1rem 1.3rem;
+      background: white;
+      border: none;
+      text-align: left;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #0F172A;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .faq-question:hover {
+      background: #F8FAFE;
+    }
+    .faq-question i {
+      color: var(--primary);
+      font-size: 1rem;
+      transition: transform 0.2s;
+    }
+    .faq-question.active i {
+      transform: rotate(180deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+      padding: 0 1.3rem;
+      color: #475569;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      border-top: none;
+    }
+    .faq-answer.show {
+      max-height: 300px;
+      padding: 0 1.3rem 1rem 1.3rem;
+      border-top: 1px solid #E2E8F0;
+    }
+    .faq-footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+    }
+    .faq-footer p {
+      color: #64748B;
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .btn-faq-contact {
+      background: var(--primary);
+      color: white;
+      padding: 0.65rem 1.5rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s;
+    }
+    .btn-faq-contact:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      color: white;
+    }
+
+    /* Pricing cards */
+    .pricing-card.featured { border: 2px solid var(--primary); }
+    .pricing-badge { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); }
+    .btn-primary-custom { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); }
+    .btn-outline-custom:hover { border-color: var(--primary); color: var(--primary); }
+    .why-story-index { color: rgba(79,70,229,0.3); }
+    .why-story-meta span::before { background: linear-gradient(135deg, var(--primary), var(--primary-light)); }
+
+    /* CTA Fusion */
+    .cta-fusion {
+      background: linear-gradient(125deg, #4F46E5 0%, #201d5d 100%);
+      border-radius: 40px;
+      padding: 2rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-fusion::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      left: -10%;
+      width: 60%;
+      height: 140%;
+      background: radial-gradient(ellipse at 20% 40%, rgba(255,255,255,0.12), transparent 70%);
+      pointer-events: none;
+    }
+    .cta-fusion h2 {
+      color: white;
+      font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .cta-fusion p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      max-width: 550px;
+    }
+    .btn-fusion-white {
+      background: white;
+      color: var(--primary-dark);
+      border: none;
+      padding: 0.7rem 1.8rem;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+    .btn-fusion-white:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px -8px rgba(0, 0, 0, 0.25);
+      background: #F8FAFF;
+    }
+
+    /* Brand Partner Section - Dark Background */
+    .brand-partner-dark {
+      background: linear-gradient(140deg, #262372 0%, #232144 54%, #2b2a41 100%);
+      padding: 3rem 0;
+    }
+    .brand-partner-dark .section-title {
+      color: white;
+    }
+    .brand-partner-dark .section-title span {
+      color: var(--primary);
+    }
+    .brand-partner-dark .section-desc {
+      color: rgba(255, 255, 255, 0.7);
+    }
+    .brand-partner-dark .partner-logos-row {
+      background: rgba(255, 255, 255, 0.03);
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    .brand-partner-dark .partner-logo-item {
+      position: relative;
+      transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+      overflow: hidden;
+    }
+    .brand-partner-dark .partner-logo-item:hover {
+      transform: translateY(-4px) scale(1.02);
+      border-color: rgba(129, 140, 248, 0.5);
+      box-shadow: 0 8px 25px -8px rgba(79, 70, 229, 0.4);
+    }
+    .brand-partner-dark .partner-logo-item::before {
+      content: '';
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      right: -2px;
+      bottom: -2px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light), var(--primary));
+      border-radius: inherit;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+      z-index: -1;
+    }
+    .brand-partner-dark .partner-logo-item:hover::before {
+      opacity: 0.3;
+    }
+    .brand-partner-dark .partner-logo-item i {
+      transition: all 0.3s ease;
+    }
+    .brand-partner-dark .partner-logo-item:hover i {
+      transform: scale(1.15) rotate(5deg);
+      filter: drop-shadow(0 0 8px rgba(129, 140, 248, 0.5));
+    }
+    .brand-partner-dark .partner-logo-item span {
+      color: rgba(255, 255, 255, 0.9) !important;
+      transition: color 0.3s ease;
+    }
+    .brand-partner-dark .partner-logo-item:hover span {
+      color: var(--primary-light) !important;
+    }
+    .brand-partner-dark .partner-logo-sep {
+      background: rgba(255, 255, 255, 0.1);
+    }
+    .brand-partner-dark .badge-outline-custom {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.15);
+      color: var(--primary-light);
+      transition: all 0.3s ease;
+    }
+    .brand-partner-dark .badge-outline-custom:hover {
+      border-color: var(--primary-light);
+      background: rgba(129, 140, 248, 0.1);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 768px) {
+      .faq-two-column {
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+      .faq-topics {
+        flex: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 0.8rem;
+      }
+      .topic-item {
+        justify-content: center;
+      }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+      .hero-visual-stage { min-height: 400px; }
+    }
+    @media (max-width: 576px) {
+      .stats-grid { grid-template-columns: 1fr; }
+      .cta-fusion { padding: 1.5rem; border-radius: 28px; }
+      .btn-fusion-white { width: 100%; justify-content: center; margin-top: 0.8rem; }
+      .faq-question { padding: 0.9rem 1.2rem; font-size: 0.88rem; }
+    }
+  </style>
+</head>
+<body data-site-root="">
+
+<!-- NAVBAR -->
+<div id="navbar-root" data-include="/components/navbar.html"></div>
+
+<!-- HERO SECTION with circular lines -->
+<section class="hero-section">
+  <div class="hero-grid-lines" aria-hidden="true"></div>
+  <div class="container hero-content-shell">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <h1 class="hero-title fade-in-up-2">
+          Business Smartphones for<br>
+          <span class="hero-title-accent">Enterprise Teams</span>
+        </h1>
+        <p class="hero-lead fade-in-up-3">
+          Samsung Galaxy, Apple iPhone &amp; Google Pixel — authorized business smartphone procurement, MDM-enrolled and deployed across India for mobile workforces of any size.
+        </p>
+        <div class="d-flex gap-3 flex-wrap hero-btns fade-in-up-4">
+          <a href="../../insights/pricing.html" class="btn-outline-custom hero-secondary-btn">
+            View Pricing
+          </a>
+        </div>
+        <div class="hero-proof-list fade-in-up-4">
+          <div class="hero-proof-item"><i class="bi bi-check-circle-fill"></i> Authorized Samsung &amp; Apple Reseller</div>
+          <div class="hero-proof-item"><i class="bi bi-check-circle-fill"></i> MDM enrolment &amp; Knox / DEP setup</div>
+          <div class="hero-proof-item"><i class="bi bi-check-circle-fill"></i> Corporate SIM provisioning support</div>
+        </div>
+        <div class="hero-mini-grid fade-in-up-4">
+          <div class="hero-mini-card"><strong>3</strong><span>Top brands</span></div>
+          <div class="hero-mini-card"><strong>5G</strong><span>Ready devices</span></div>
+          <div class="hero-mini-card"><strong>PAN India</strong><span>Delivery</span></div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="hero-visual-stage fade-in-up-4">
+          <div class="circular-lines">
+            <div class="circle-line circle-line-1"></div>
+            <div class="circle-line circle-line-2"></div>
+            <div class="circle-line circle-line-3"></div>
+            <div class="circle-line circle-line-4"></div>
+            <div class="circle-line circle-line-5"></div>
+            <div class="center-glow"></div>
+          </div>
+          <div class="hero-main-img">
+            <img src="../../assets/images/Hardware/smartphone1.jpg" alt="Business Smartphones">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE SECTION -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <span class="marquee-item"><i class="bi bi-phone"></i> Samsung Galaxy S25 Ultra</span>
+    <span class="marquee-item"><i class="bi bi-phone"></i> iPhone 16 Pro Max</span>
+    <span class="marquee-item"><i class="bi bi-phone"></i> Google Pixel 9 Pro</span>
+    <span class="marquee-item"><i class="bi bi-phone"></i> Samsung Galaxy A55</span>
+    <span class="marquee-item"><i class="bi bi-phone-fill"></i> Samsung Knox Enrolled</span>
+    <span class="marquee-item"><i class="bi bi-shield-check"></i> MDM Pre-enrolled</span>
+    <span class="marquee-item"><i class="bi bi-sim"></i> Corporate SIM Ready</span>
+    <span class="marquee-item"><i class="bi bi-patch-check"></i> Authorized Reseller</span>
+    <span class="marquee-item"><i class="bi bi-headset"></i> Warranty Support</span>
+    <span class="marquee-item"><i class="bi bi-lightning-charge"></i> Same-Day Dispatch</span>
+    <span class="marquee-item"><i class="bi bi-phone"></i> Samsung Galaxy S25 Ultra</span>
+    <span class="marquee-item"><i class="bi bi-phone"></i> iPhone 16 Pro Max</span>
+    <span class="marquee-item"><i class="bi bi-phone"></i> Google Pixel 9 Pro</span>
+    <span class="marquee-item"><i class="bi bi-phone"></i> Samsung Galaxy A55</span>
+    <span class="marquee-item"><i class="bi bi-phone-fill"></i> Samsung Knox Enrolled</span>
+    <span class="marquee-item"><i class="bi bi-shield-check"></i> MDM Pre-enrolled</span>
+    <span class="marquee-item"><i class="bi bi-sim"></i> Corporate SIM Ready</span>
+    <span class="marquee-item"><i class="bi bi-patch-check"></i> Authorized Reseller</span>
+    <span class="marquee-item"><i class="bi bi-headset"></i> Warranty Support</span>
+    <span class="marquee-item"><i class="bi bi-lightning-charge"></i> Same-Day Dispatch</span>
+  </div>
+</div>
+
+<!-- PRODUCT SPOTLIGHT -->
+<section class="section-pad" id="products" style="background:linear-gradient(180deg,rgba(79,70,229,0.05) 0%,#f8fbff 44%,#ffffff 100%);">
+  <div class="container">
+    <div class="laptops-spotlight reveal" style="background: linear-gradient(140deg, #262372 0%, #232144 54%, #2b2a41 100%);">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5">
+          <h2 class="laptops-spotlight-title">Enterprise smartphones. MDM-enrolled. Secure from day one.</h2>
+          <p class="laptops-spotlight-desc">Every smartphone is sourced through authorized channels, enrolled in your MDM via Samsung Knox, Apple DEP, or Android Zero-Touch, and secured with corporate policies before shipping — so your team powers on and gets to work.</p>
+          <div class="spotlight-points">
+            <span><i class="bi bi-check2-circle"></i> Knox / DEP / Zero-Touch MDM enrolment included</span>
+            <span><i class="bi bi-check2-circle"></i> Extended warranty &amp; accidental damage cover available</span>
+            <span><i class="bi bi-check2-circle"></i> GST invoicing and full manufacturer documentation</span>
+          </div>
+          <div class="spotlight-metrics">
+            <div class="spotlight-metric"><strong>3</strong><span>Top brands</span></div>
+            <div class="spotlight-metric"><strong>PAN India</strong><span>Delivery coverage</span></div>
+            <div class="spotlight-metric"><strong>MDM</strong><span>Pre-enrolled</span></div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="spotlight-visual reveal reveal-delay-2">
+            <div class="spotlight-visual-img" style="background-image:url('../../assets/images/Hardware/smartphone2.webp');background-size:cover;background-position:center;"></div>
+            <div class="spotlight-float-chip"><i class="bi bi-shield-lock"></i> MDM enrolled &amp; policies applied</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- PRODUCT CARDS -->
+     <!--
+    <div class="row g-4 mt-2" id="products-grid">
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-phone"></i></span>
+            <span class="product-highlight-pill">Samsung · Flagship</span>
+          </div>
+          <h3>Samsung Galaxy S25 Ultra</h3>
+          <p>The ultimate business smartphone — S Pen, Galaxy AI, 200MP camera, and Samsung Knox security for the most demanding executive and field users.</p>
+          <div class="product-highlight-list">
+            <span>Snapdragon 8 Elite</span><span>12GB RAM</span><span>256GB</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹1,29,999</span>
+             <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-phone"></i></span>
+            <span class="product-highlight-pill">Apple · iOS Enterprise</span>
+          </div>
+          <h3>iPhone 16 Pro Max</h3>
+          <p>Apple's most powerful iPhone for enterprise — A18 Pro chip, Apple Intelligence, the best camera system in any iPhone, and seamless DEP enrolment.</p>
+          <div class="product-highlight-list">
+            <span>A18 Pro</span><span>8GB RAM</span><span>256GB</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹1,34,900</span>
+            <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-phone"></i></span>
+            <span class="product-highlight-pill">Google Pixel · AI-first</span>
+          </div>
+          <h3>Google Pixel 9 Pro</h3>
+          <p>Google's flagship with 7 years of OS and security updates, Gemini AI built-in, and Android Zero-Touch enrolment for enterprise deployment at scale.</p>
+          <div class="product-highlight-list">
+            <span>Google Tensor G4</span><span>16GB RAM</span><span>256GB</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹1,06,999</span>
+            <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-phone"></i></span>
+            <span class="product-highlight-pill">Samsung · Mid-range</span>
+          </div>
+          <h3>Samsung Galaxy A55 5G</h3>
+          <p>The smart mid-range choice for large field-force deployments — 5G-ready, IP67 rated, Samsung Knox, and excellent battery life at a compelling business price.</p>
+          <div class="product-highlight-list">
+            <span>Exynos 1480</span><span>8GB RAM</span><span>128GB</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹36,999</span>
+           <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span> 
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-phone-fill"></i></span>
+            <span class="product-highlight-pill">Samsung · Rugged</span>
+          </div>
+          <h3>Samsung Galaxy XCover7 Pro</h3>
+          <p>Military-grade rugged smartphone for field teams — MIL-STD-810H rated, IP68 waterproof, programmable PTT button, and replaceable battery.</p>
+          <div class="product-highlight-list">
+            <span>Dimensity 6100+</span><span>6GB RAM</span><span>128GB</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹48,999</span>
+            <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <a href="#" class="product-highlight-card">
+          <div class="product-highlight-top">
+            <span class="product-highlight-icon"><i class="bi bi-phone"></i></span>
+            <span class="product-highlight-pill">Apple · Mid-range iOS</span>
+          </div>
+          <h3>iPhone 16</h3>
+          <p>Full Apple ecosystem access at a more accessible price point — A18 chip, Apple Intelligence features, DEP enrolment, and Apple's best-in-class security.</p>
+          <div class="product-highlight-list">
+            <span>A18 Chip</span><span>8GB RAM</span><span>128GB</span>
+          </div>
+          <div class="product-highlight-footer">
+            <span class="product-highlight-note">from ₹79,900</span>
+         <span class="product-highlight-link">Enquire <i class="bi bi-arrow-right"></i></span> 
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+-->
+
+<!-- STATS SECTION -->
+<section class="stats-section">
+  <div class="container">
+    <h3 class="stats-heading reveal">Mobile enterprise ecosystem, delivered by Microhub.</h3>
+    <p class="stats-subtext reveal">From a single executive device to a 2,000-unit field-force rollout — Microhub handles every step of business smartphone procurement in India.</p>
+    <div class="stats-grid reveal">
+      <div class="stat-item"><div class="stat-number">800+</div><div class="stat-label">Teams Mobilised</div><div class="stat-note">Across field sales, executives &amp; enterprises.</div></div>
+      <div class="stat-item"><div class="stat-number">5G</div><div class="stat-label">Ready Devices</div><div class="stat-note">All current-gen 5G smartphones in stock.</div></div>
+      <div class="stat-item"><div class="stat-number">&lt;24h</div><div class="stat-label">Dispatch SLA</div><div class="stat-note">MDM-enrolled and shipped same day.</div></div>
+      <div class="stat-item"><div class="stat-number">7yr</div><div class="stat-label">OS Updates</div><div class="stat-note">Pixel &amp; Samsung enterprise update promise.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY MICROHUB FOR SMARTPHONES -->
+<section class="section-pad why-laptops-section">
+  <div class="container">
+    <div class="text-center mb-4 reveal">
+      <h2 class="section-title">The Smartest Way to <span>Buy Smartphones for Business</span></h2>
+      <p class="section-desc mx-auto">Microhub is an authorized reseller for Samsung and Apple — we handle procurement, MDM enrolment, and lifecycle support so your mobile fleet is always secure and managed.</p>
+    </div>
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-5 d-flex">
+        <figure class="why-story-media reveal reveal-delay-1" style="flex:1 1 auto;margin:0;">
+          <img src="../../assets/images/Hardware/smartphone3.jpg" alt="Business smartphone deployment">
+        </figure>
+      </div>
+      <div class="col-lg-7 d-flex">
+        <div class="why-story-copy reveal reveal-delay-2">
+          <h3 class="why-story-title">From procurement to policy — we handle the entire mobile deployment.</h3>
+          <p class="why-story-lead">Business smartphone procurement is more than buying handsets. Microhub links devices to your MDM via Samsung Knox, Apple DEP, or Android Zero-Touch, applies your corporate policies, and delivers ready-to-activate phones — so your team skips the setup entirely.</p>
+          <div class="why-story-list">
+            <article class="why-story-item"><span class="why-story-index">01</span><div class="why-story-body"><h4>Knox, DEP &amp; Zero-Touch enrolment</h4><p>Every device is linked to your MDM — Microsoft Intune, Jamf, VMware Workspace ONE, or SOTI — via Samsung Knox, Apple DEP, or Android Zero-Touch before it ships, enabling instant corporate enrolment on first boot.</p></div></article>
+            <article class="why-story-item"><span class="why-story-index">02</span><div class="why-story-body"><h4>Platform guidance for every team</h4><p>iOS for executives and creative teams, Samsung Knox for enterprise Android deployments, rugged Galaxys for field operations — we match the right platform to every use case and budget.</p></div></article>
+            <article class="why-story-item"><span class="why-story-index">03</span><div class="why-story-body"><h4>Volume pricing &amp; accidental damage cover</h4><p>Microhub unlocks Samsung and Apple business pricing for bulk orders and can bundle accidental damage protection plans to keep your mobile fleet covered through everyday knocks and drops.</p></div></article>
+            <article class="why-story-item"><span class="why-story-index">04</span><div class="why-story-body"><h4>Mobile lifecycle management</h4><p>Device refresh cycles, swap-and-replace logistics, lost device remote wipe, and end-of-life trade-in — Microhub manages the full smartphone lifecycle so your IT team stays in control.</p></div></article>
+          </div>
+          <div class="why-story-meta"><span>Authorized Reseller</span><span>PAN India delivery</span><span>MDM pre-enrolled</span></div>
+          <div class="why-story-actions"><a href="../../get-started/signup.html" class="btn-primary-custom">Get a Quote <i class="bi bi-arrow-right"></i></a><p>Trusted by Indian enterprises for end-to-end mobile fleet procurement and management.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND PARTNER SECTION -->
+<section class="brand-partner-dark">
+  <div class="container">
+    <div class="text-center mb-4 reveal">
+      <h2 class="section-title">Official Authorized <span>Reseller</span></h2>
+      <p class="section-desc mx-auto">Every smartphone sold by Microhub is genuine, covered by full manufacturer warranty, and sourced through authorized channels.</p>
+    </div>
+   <div class="partner-logos-row reveal reveal-delay-1">
+  <div class="partner-logo-item"><i class="bi bi-phone" style="font-size:1.8rem;color:#1428A0"></i><span>Samsung</span></div>
+  <div class="partner-logo-sep"></div>
+  <div class="partner-logo-item"><i class="bi bi-apple" style="font-size:1.8rem;color:#1d1d1f"></i><span>iPhone</span></div>
+  <div class="partner-logo-sep"></div>
+  <div class="partner-logo-item"><i class="bi bi-phone" style="font-size:1.8rem;color:#4285F4"></i><span>Google Pixel</span></div>
+  <div class="partner-logo-sep"></div>
+  <div class="partner-logo-item"><i class="bi bi-shield-lock" style="font-size:1.8rem;color:#1428A0"></i><span>Samsung Knox</span></div>
+  <div class="partner-logo-sep"></div>
+  <div class="partner-logo-item"><i class="bi bi-phone-fill" style="font-size:1.8rem;color:#34A853"></i><span>Zero-Touch</span></div>
+</div>
+    <div class="d-flex justify-content-center gap-3 flex-wrap mt-3 reveal reveal-delay-2">
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;"><i class="bi bi-patch-check-fill" style="color:var(--primary)"></i> Authorized Reseller</div>
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;"><i class="bi bi-shield-fill-check" style="color:var(--primary)"></i> Full Manufacturer Warranty</div>
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;"><i class="bi bi-phone" style="color:var(--primary)"></i> MDM Pre-enrolled</div>
+      <div class="badge-outline-custom" style="display:flex;align-items:center;gap:0.5rem;padding:0.4rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:600;"><i class="bi bi-5g" style="color:var(--primary)"></i> 5G Ready</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PRICING -->
+<!-- <section class="section-pad pricing-section" id="pricing">
+  <div class="container">
+    <div class="text-center mb-2 reveal">
+      <h2 class="section-title">Smartphone Plans, <span>No Hidden Costs</span></h2>
+      <p class="section-desc mx-auto">All plans include GST invoicing, manufacturer warranty, and MDM enrolment. Accidental damage cover available on every tier.</p>
+    </div>
+    <div class="pricing-grid reveal">
+
+      <div class="pricing-card">
+        <div class="pricing-tier">Field</div>
+        <div class="pricing-price">₹37K</div>
+        <div class="pricing-sub">per device</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li><i class="bi bi-check-circle-fill"></i> Samsung Galaxy A55 5G</li>
+          <li><i class="bi bi-check-circle-fill"></i> 8GB RAM, 128GB</li>
+          <li><i class="bi bi-check-circle-fill"></i> IP67 rated</li>
+          <li><i class="bi bi-check-circle-fill"></i> Samsung Knox enrolled</li>
+          <li><i class="bi bi-check-circle-fill"></i> 1-year warranty</li>
+          <li><i class="bi bi-check-circle-fill"></i> MDM enrolment included</li>
+        </ul>
+        <a href="#" class="btn-outline-custom w-100 justify-content-center">Choose Field</a>
+      </div>
+
+      <div class="pricing-card">
+        <div class="pricing-tier">Business</div>
+        <div class="pricing-price">₹80K</div>
+        <div class="pricing-sub">per device</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li><i class="bi bi-check-circle-fill"></i> iPhone 16</li>
+          <li><i class="bi bi-check-circle-fill"></i> A18 Chip, 8GB RAM, 128GB</li>
+          <li><i class="bi bi-check-circle-fill"></i> Apple DEP enrolment</li>
+          <li><i class="bi bi-check-circle-fill"></i> Apple Intelligence features</li>
+          <li><i class="bi bi-check-circle-fill"></i> 1-year Apple warranty</li>
+          <li><i class="bi bi-check-circle-fill"></i> MDM + DEP enrolment</li>
+        </ul>
+        <a href="#" class="btn-outline-custom w-100 justify-content-center">Choose Business</a>
+      </div>
+
+      <div class="pricing-card featured">
+        <div class="pricing-badge">Most Popular</div>
+        <div class="pricing-tier">Executive</div>
+        <div class="pricing-price">₹1.07L</div>
+        <div class="pricing-sub">per device</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li><i class="bi bi-check-circle-fill"></i> Google Pixel 9 Pro</li>
+          <li><i class="bi bi-check-circle-fill"></i> Tensor G4, 16GB RAM, 256GB</li>
+          <li><i class="bi bi-check-circle-fill"></i> 7 years OS + security updates</li>
+          <li><i class="bi bi-check-circle-fill"></i> Zero-Touch MDM enrolment</li>
+          <li><i class="bi bi-check-circle-fill"></i> Accidental damage cover</li>
+          <li><i class="bi bi-check-circle-fill"></i> Priority support</li>
+        </ul>
+        <a href="#" class="btn-primary-custom w-100 justify-content-center">Choose Executive</a>
+      </div>
+
+      <div class="pricing-card">
+        <div class="pricing-tier">Flagship</div>
+        <div class="pricing-price">₹1.3L+</div>
+        <div class="pricing-sub">per device</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li><i class="bi bi-check-circle-fill"></i> Samsung S25 Ultra / iPhone 16 Pro Max</li>
+          <li><i class="bi bi-check-circle-fill"></i> 12–16GB RAM, 256GB+</li>
+          <li><i class="bi bi-check-circle-fill"></i> S Pen / ProRes Video</li>
+          <li><i class="bi bi-check-circle-fill"></i> Advanced Knox / DEP</li>
+          <li><i class="bi bi-check-circle-fill"></i> Accidental damage cover</li>
+          <li><i class="bi bi-check-circle-fill"></i> 24/7 dedicated support</li>
+        </ul>
+        <a href="#" class="btn-outline-custom w-100 justify-content-center">Choose Flagship</a>
+      </div>
+
+    </div>
+  </div>
+</section> -->
+
+<!-- TESTIMONIALS -->
+<!-- <section class="section-pad testimonials-section">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <h2 class="section-title">Trusted by <span>India's Best Teams</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Microhub deployed 500 Samsung Galaxy A55s for our field sales team in two weeks. Knox enrolment and Intune policies were applied before delivery — our sales reps opened the box and were logged into CRM within minutes."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">KR</div>
+            <div><div class="testimonial-name">Karan Rao</div><div class="testimonial-role">VP Sales Operations, SwiftRetail</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"We standardised on iPhone 16 Pro through Microhub for our entire leadership team. DEP enrolment and Jamf policies were seamless — IT had zero manual setup to do. The volume pricing was also significantly better than retail."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">TM</div>
+            <div><div class="testimonial-name">Tanvi Mishra</div><div class="testimonial-role">CIO, HeliosGroup</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"1,200 Pixel 9 Pros for our logistics network — Microhub coordinated delivery across 14 cities, handled Zero-Touch enrolment, and gave us a single invoice. The 7-year update commitment on Pixel gives us confidence in the fleet lifecycle."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AS</div>
+            <div><div class="testimonial-name">Arjun Singh</div><div class="testimonial-role">Head of IT, FastMove Logistics</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- FAQ SECTION - TWO COLUMN LAYOUT -->
+<section class="faq-section-redesign">
+  <div class="container">
+    <div class="faq-header">
+      <h2>Frequently Asked <span>Questions</span></h2>
+      <p>Everything you need to know about buying smartphones through Microhub for your business.</p>
+    </div>
+    <div class="faq-two-column">
+      <!-- Left Column - Topics -->
+      <div class="faq-topics">
+        <div class="topic-item"><i class="bi bi-patch-check-fill"></i> Authorized Brands</div>
+        <div class="topic-item"><i class="bi bi-shield-check"></i> Knox &amp; MDM</div>
+        <div class="topic-item"><i class="bi bi-apple"></i> Apple DEP</div>
+        <div class="topic-item"><i class="bi bi-percent"></i> Volume Discounts</div>
+        <div class="topic-item"><i class="bi bi-recycle"></i> Trade-ins &amp; Lifecycle</div>
+      </div>
+      
+      <!-- Right Column - Questions & Answers -->
+      <div class="faq-questions">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            Which smartphone brands does Microhub supply?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Microhub is an authorized reseller for <strong>Samsung, Apple, and Google Pixel</strong> business devices. Every unit is genuine, sourced through the authorized channel, and comes with a valid GST invoice and full manufacturer warranty.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            What is Samsung Knox and how does MDM enrolment work?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Samsung Knox is Samsung's enterprise security platform — it creates a hardware-backed secure environment on the device. Microhub registers devices to your Knox Mobile Enrolment account so that when an employee switches on their phone for the first time, it automatically enrols in your MDM (Intune, Workspace ONE, etc.) and applies corporate policies — <strong>zero manual setup</strong>.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            Can Microhub enrol iPhones in Apple DEP before delivery?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Yes. Microhub links iPhones to your Apple Business Manager account via the Device Enrolment Program (DEP). When an employee activates the iPhone, it automatically enrols in your MDM — Jamf, Mosyle, Kandji, or Intune — and your corporate configuration profile is applied instantly. No IT intervention required at the employee's end.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            Do you offer volume discounts for bulk smartphone orders?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Yes. For orders of <strong>20+ units</strong> we unlock Samsung and Apple business pricing, which is typically better than retail. For 100+ units we offer a dedicated account manager, phased delivery scheduling across multiple locations, and custom MDM configuration support.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFAQ(this)">
+            Does Microhub handle end-of-life device management and trade-ins?
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Yes. Microhub offers <strong>device refresh and trade-in programmes</strong> for enterprise customers — we remotely wipe retired devices, arrange collection, assess residual value, and offset the cost against your next refresh order. We also provide certified data destruction certificates for compliance.
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="faq-footer">
+      <p>Still have questions? Our mobile team is happy to help.</p>
+      <a href="../../get-started/signup.html" class="btn-faq-contact">
+        Talk to Sales <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<div style="padding: 0 0 3rem 0;">
+  <div class="container">
+    <div class="cta-fusion">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-md-7">
+          <h2>Equip Your Team with Business Smartphones Today</h2>
+          <p>Get genuine devices delivered, MDM-enrolled, and policy-ready — with a single GST invoice, accidental damage cover option, and one dedicated support relationship.</p>
+        </div>
+        <div class="col-md-auto mt-3 mt-md-0">
+          <a href="../../get-started/signup.html" class="btn-fusion-white">
+            Get a Quote <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div id="footer-root" data-include="/components/footer.html"></div>
+<button id="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script>
+  // FAQ toggle function - identical to other pages
+  function toggleFAQ(button) {
+    const answer = button.nextElementSibling;
+    
+    // Close all other FAQs
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      if (btn !== button && btn.classList.contains('active')) {
+        btn.classList.remove('active');
+        btn.nextElementSibling.classList.remove('show');
+      }
+    });
+    
+    // Toggle current
+    button.classList.toggle('active');
+    answer.classList.toggle('show');
+  }
+  
+  // Open first FAQ by default on page load
+  document.addEventListener('DOMContentLoaded', function() {
+    const firstFaq = document.querySelector('.faq-question');
+    if (firstFaq) {
+      firstFaq.classList.add('active');
+      firstFaq.nextElementSibling.classList.add('show');
+    }
+  });
+</script>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/component-loader.js"></script>
+<script src="../../assets/js/navigation.js"></script>
+<script src="../../assets/js/main.js"></script>
+<script src="../../assets/js/enhancements.js"></script>
+</body>
+</html>

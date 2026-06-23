@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Development - Microhub | Business Websites and Web Apps</title>
+  <meta name="description" content="Microhub Website Development builds fast, responsive, conversion-focused business websites with UX planning, SEO foundations, analytics, and ongoing support.">
+  <meta name="keywords" content="website development India, business website design, web development company, responsive website, Microhub website development">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Website Development - Microhub">
+  <meta property="og:description" content="Fast, responsive, conversion-focused websites built with UX, SEO, analytics, and support from one team.">
+  <meta property="og:url" content="https://microhub.in/what-we-do/solutions/web-dev">
+  <meta property="og:image" content="https://microhub.in/assets/images/Microhub_logo.png">
+  <link rel="canonical" href="https://microhub.in/what-we-do/solutions/web-dev">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/global.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="stylesheet" href="/assets/css/solutions.css">
+  <link rel="icon" href="/assets/images/microhub-icon.png" type="image/png" sizes="16x16">
+  <link rel="icon" href="/assets/images/microhub-icon.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/images/microhub-icon.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/images/microhub-icon.png" sizes="180x180">
+  <link rel="shortcut icon" href="/assets/images/microhub-icon.png" type="image/png">
+  <style>
+    .web-placeholder {
+      width: 100%;
+      min-height: 340px;
+      border-radius: 24px;
+      background:
+        radial-gradient(circle at 18% 18%, rgba(165,180,252,0.28), transparent 26%),
+        linear-gradient(145deg, #f8f9ff 0%, #eef2ff 48%, #ffffff 100%);
+      border: 1px solid rgba(99,102,241,0.14);
+      box-shadow: 0 24px 70px rgba(15,23,42,0.12);
+      padding: 1.1rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sp-hero-right .web-placeholder {
+      max-width: 520px;
+      margin-left: auto;
+      min-height: 390px;
+      transform: rotate(-1deg);
+    }
+
+    .web-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(79,70,229,0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(79,70,229,0.045) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+    }
+
+    .web-browser {
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      min-height: inherit;
+      border-radius: 18px;
+      background: #fff;
+      overflow: hidden;
+      border: 1px solid #e5e7eb;
+      box-shadow: 0 18px 45px rgba(15,23,42,0.1);
+    }
+
+    .web-browser-bar {
+      height: 42px;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0 1rem;
+      background: #0d1117;
+    }
+
+    .web-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.28);
+    }
+
+    .web-address {
+      flex: 1;
+      height: 18px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.1);
+      margin-left: 0.5rem;
+    }
+
+    .web-canvas {
+      padding: 1.25rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .web-hero-block {
+      min-height: 112px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #1c1a42 0%, #4f46e5 100%);
+      padding: 1.25rem;
+      color: #fff;
+    }
+
+    .web-line {
+      height: 10px;
+      border-radius: 999px;
+      background: #e5e7eb;
+    }
+
+    .web-hero-block .web-line {
+      background: rgba(255,255,255,0.8);
+      max-width: 68%;
+      margin-bottom: 0.75rem;
+    }
+
+    .web-hero-block .web-line.small {
+      max-width: 46%;
+      opacity: 0.5;
+    }
+
+    .web-card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+    }
+
+    .web-card-mini {
+      min-height: 74px;
+      border-radius: 14px;
+      background: #f8f9ff;
+      border: 1px solid #eef2ff;
+      padding: 0.75rem;
+      display: grid;
+      align-content: center;
+      gap: 0.45rem;
+    }
+
+    .web-icon-mini {
+      width: 26px;
+      height: 26px;
+      border-radius: 9px;
+      background: #eef2ff;
+      color: #4f46e5;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+    }
+
+    .web-feature-image {
+      min-height: 340px;
+      background: linear-gradient(145deg, #0d0f14 0%, #1c1a42 100%);
+      border-radius: 24px;
+      padding: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .web-feature-image::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 28% 28%, rgba(99,102,241,0.24), transparent 48%);
+    }
+
+    .web-feature-panel {
+      position: relative;
+      z-index: 1;
+      width: min(86%, 390px);
+      background: rgba(255,255,255,0.96);
+      border-radius: 18px;
+      padding: 1rem;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.2);
+    }
+
+    .web-panel-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+
+    .web-panel-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+      background: #eef2ff;
+      color: #4f46e5;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    @media (max-width: 768px) {
+      .sp-hero-right .web-placeholder {
+        margin: 0 auto;
+        min-height: 320px;
+        transform: none;
+      }
+      .web-card-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body class="sp-page page-webdev" data-site-root="">
+<div id="sp-loader"><div class="sp-loader-ring"></div></div>
+<div id="navbar-root" data-include="/components/navbar.html"></div>
+
+<section class="sp-hero">
+  <div class="sp-hero-grid"></div>
+  <div class="container sp-hero-inner sp-hero-flex">
+    <div>
+      <span class="sp-kicker sp-load" style="--d:0.06s">
+        <i class="bi bi-globe2"></i> Software Solution / Website Development
+      </span>
+
+      <h1 class="sp-title sp-load" style="--d:0.16s">
+        <span>Websites Built for</span>
+        <span>Trust, Speed, and Leads</span>
+      </h1>
+
+      <p class="sp-desc sp-load" style="--d:0.26s">
+        Microhub plans, designs, and develops business websites that are easy to navigate, simple to maintain, and ready for search, analytics, and conversion from day one.
+      </p>
+
+      <div class="sp-hero-actions sp-load" style="--d:0.36s">
+        <a href="/get-started/signup.html" class="btn-primary-custom">Start Website Project <i class="bi bi-arrow-right"></i></a>
+        <a href="/get-started/contact.html" class="btn-outline-custom">Talk to Sales</a>
+      </div>
+    </div>
+
+    <div class="sp-hero-right sp-load" style="--d:0.3s" aria-label="Website design preview placeholder">
+      <div class="web-placeholder">
+        <div class="web-browser">
+          <div class="web-browser-bar">
+            <span class="web-dot"></span>
+            <span class="web-dot"></span>
+            <span class="web-dot"></span>
+            <span class="web-address"></span>
+          </div>
+          <div class="web-canvas">
+            <div class="web-hero-block">
+              <div class="web-line"></div>
+              <div class="web-line small"></div>
+            </div>
+            <div class="web-card-grid">
+              <div class="web-card-mini"><span class="web-icon-mini"><i class="bi bi-phone"></i></span><span class="web-line"></span></div>
+              <div class="web-card-mini"><span class="web-icon-mini"><i class="bi bi-speedometer2"></i></span><span class="web-line"></span></div>
+              <div class="web-card-mini"><span class="web-icon-mini"><i class="bi bi-graph-up"></i></span><span class="web-line"></span></div>
+            </div>
+            <span class="web-line" style="width:82%"></span>
+            <span class="web-line" style="width:58%"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sp-stats">
+  <div class="container">
+    <div class="sp-stats-grid">
+      <div class="sp-stat sp-reveal"><strong>Mobile-first</strong><span>Responsive layouts for every screen</span></div>
+      <div class="sp-stat sp-reveal sp-reveal-d1"><strong>SEO-ready</strong><span>Clean structure and metadata basics</span></div>
+      <div class="sp-stat sp-reveal sp-reveal-d2"><strong>Fast</strong><span>Performance-minded front-end build</span></div>
+      <div class="sp-stat sp-reveal sp-reveal-d3"><strong>Supported</strong><span>Launch, handover, and improvements</span></div>
+    </div>
+  </div>
+</div>
+
+<section class="sp-feature-rows">
+  <div class="container">
+    <div class="sp-head sp-reveal" style="margin-bottom:3.5rem">
+      <span class="sp-eyebrow"><i class="bi bi-window-stack"></i> End-to-End Web Delivery</span>
+      <h2>From Website Strategy to Launch-Ready Experience</h2>
+      <p>We connect UX planning, content structure, visual design, development, testing, and support so your website feels consistent before and after launch.</p>
+    </div>
+
+    <div class="sp-feature-row sp-reveal" id="web-strategy">
+      <div class="sp-feat-visual">
+        <div class="web-feature-image">
+          <div class="web-feature-panel">
+            <div class="web-panel-top">
+              <span class="web-panel-badge"><i class="bi bi-diagram-3"></i> Sitemap</span>
+              <i class="bi bi-check-circle-fill" style="color:#4f46e5"></i>
+            </div>
+            <div class="web-line" style="width:72%;margin-bottom:0.75rem"></div>
+            <div class="web-line" style="width:92%;margin-bottom:0.75rem"></div>
+            <div class="web-line" style="width:54%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sp-feat-content">
+        <span class="sp-feat-step">Strategy</span>
+        <h3>Clear Structure Before Design Starts</h3>
+        <p>We begin with the audience, offer, navigation, and conversion points, so the website is not just attractive but easy for visitors to understand and act on.</p>
+        <ul class="sp-feat-bullets">
+          <li><i class="bi bi-check-circle-fill"></i> Website goal mapping for leads, enquiries, hiring, or product discovery</li>
+          <li><i class="bi bi-check-circle-fill"></i> Sitemap, page hierarchy, and user journey planning</li>
+          <li><i class="bi bi-check-circle-fill"></i> Content blocks shaped around clarity, trust, and action</li>
+          <li><i class="bi bi-check-circle-fill"></i> Brand-aligned design direction before development begins</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sp-feature-row sp-row-flip sp-reveal" id="web-build">
+      <div class="sp-feat-visual">
+        <div class="web-feature-image">
+          <div class="web-feature-panel">
+            <div class="web-panel-top">
+              <span class="web-panel-badge"><i class="bi bi-code-slash"></i> Build</span>
+              <i class="bi bi-lightning-charge-fill" style="color:#4f46e5"></i>
+            </div>
+            <div class="web-card-grid">
+              <div class="web-card-mini"><span class="web-icon-mini"><i class="bi bi-laptop"></i></span><span class="web-line"></span></div>
+              <div class="web-card-mini"><span class="web-icon-mini"><i class="bi bi-tablet"></i></span><span class="web-line"></span></div>
+              <div class="web-card-mini"><span class="web-icon-mini"><i class="bi bi-phone"></i></span><span class="web-line"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sp-feat-content">
+        <span class="sp-feat-step">Design & Development</span>
+        <h3>Responsive Pages with a Clean Front-End System</h3>
+        <p>We build pages with reusable sections, consistent spacing, mobile-first layouts, and optimized assets so the site remains stable as your content grows.</p>
+        <ul class="sp-feat-bullets">
+          <li><i class="bi bi-check-circle-fill"></i> Responsive UI for desktop, tablet, and mobile browsing</li>
+          <li><i class="bi bi-check-circle-fill"></i> Fast-loading sections with optimized images and careful code structure</li>
+          <li><i class="bi bi-check-circle-fill"></i> Contact forms, CTAs, lead routing, and basic integrations</li>
+          <li><i class="bi bi-check-circle-fill"></i> Browser checks and launch QA before publishing</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sp-feature-row sp-reveal" id="web-growth">
+      <div class="sp-feat-visual">
+        <div class="web-feature-image">
+          <div class="web-feature-panel">
+            <div class="web-panel-top">
+              <span class="web-panel-badge"><i class="bi bi-bar-chart-line"></i> Growth</span>
+              <i class="bi bi-graph-up-arrow" style="color:#4f46e5"></i>
+            </div>
+            <div style="display:flex;align-items:end;gap:0.55rem;height:118px">
+              <span style="height:38%;width:22%;border-radius:10px;background:#c7d2fe"></span>
+              <span style="height:58%;width:22%;border-radius:10px;background:#a5b4fc"></span>
+              <span style="height:78%;width:22%;border-radius:10px;background:#818cf8"></span>
+              <span style="height:100%;width:22%;border-radius:10px;background:#4f46e5"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sp-feat-content">
+        <span class="sp-feat-step">Launch & Improve</span>
+        <h3>SEO, Analytics, and Support After Go-Live</h3>
+        <p>A good website needs care after launch. We prepare the basics for search visibility, tracking, updates, and continuous improvements based on real visitor behaviour.</p>
+        <ul class="sp-feat-bullets">
+          <li><i class="bi bi-check-circle-fill"></i> Technical SEO basics including titles, descriptions, headings, and clean URLs</li>
+          <li><i class="bi bi-check-circle-fill"></i> Analytics and conversion tracking setup for key actions</li>
+          <li><i class="bi bi-check-circle-fill"></i> Handover support for content updates and future page additions</li>
+          <li><i class="bi bi-check-circle-fill"></i> Maintenance support for fixes, refinements, and performance checks</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sp-dark-strip">
+  <div class="container">
+    <div class="sp-dark-strip-inner sp-reveal">
+      <span class="sp-dark-strip-eyebrow"><i class="bi bi-stars"></i> Website Capabilities</span>
+      <h2>Everything a Business Website Needs to Work Harder</h2>
+      <p class="sp-dark-sub">Microhub combines design, development, SEO readiness, forms, analytics, and support so your website becomes a useful business asset, not a one-time brochure.</p>
+    </div>
+    <div class="sp-dark-caps">
+      <div class="sp-dark-cap sp-reveal">
+        <div class="sp-dark-cap-icon"><i class="bi bi-phone"></i></div>
+        <h4>Responsive UX</h4>
+        <p>Layouts designed for comfortable reading, scanning, and action across every major screen size.</p>
+      </div>
+      <div class="sp-dark-cap sp-reveal sp-reveal-d1">
+        <div class="sp-dark-cap-icon"><i class="bi bi-search"></i></div>
+        <h4>SEO Foundation</h4>
+        <p>Page structure, metadata, headings, and internal linking prepared for search visibility.</p>
+      </div>
+      <div class="sp-dark-cap sp-reveal sp-reveal-d2">
+        <div class="sp-dark-cap-icon"><i class="bi bi-send-check"></i></div>
+        <h4>Lead Capture</h4>
+        <p>Contact forms, calls to action, enquiry routing, and page flows built around conversion.</p>
+      </div>
+      <div class="sp-dark-cap sp-reveal sp-reveal-d3">
+        <div class="sp-dark-cap-icon"><i class="bi bi-tools"></i></div>
+        <h4>Maintenance</h4>
+        <p>Support for updates, fixes, new sections, landing pages, and post-launch improvements.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sp-section sp-section-alt" id="web-packages">
+  <div class="container">
+    <div class="sp-head sp-reveal" style="text-align:center;max-width:640px;margin:0 auto 3rem;">
+      <span class="sp-eyebrow"><i class="bi bi-tag"></i> Website Packages</span>
+      <h2>Flexible Scope for Different Website Needs</h2>
+      <p>Choose a lean business website, a growth-focused site, or a custom web experience depending on content depth, integrations, and support needs.</p>
+    </div>
+
+    <div class="sp-plans-grid">
+      <div class="sp-plan sp-reveal">
+        <div class="sp-plan-name">Starter Website</div>
+        <div class="sp-plan-price">Custom</div>
+        <div class="sp-plan-desc">For companies that need a polished, clear online presence.</div>
+        <div class="sp-plan-divider"></div>
+        <ul class="sp-plan-features">
+          <li><i class="bi bi-check-circle-fill"></i> Up to 5 core pages</li>
+          <li><i class="bi bi-check-circle-fill"></i> Responsive layout and brand styling</li>
+          <li><i class="bi bi-check-circle-fill"></i> Basic contact form setup</li>
+          <li><i class="bi bi-check-circle-fill"></i> SEO-ready page structure</li>
+          <li><i class="bi bi-check-circle-fill"></i> Launch support and handover</li>
+        </ul>
+        <a href="/get-started/signup.html" class="btn-outline-custom" style="width:100%;text-align:center;display:block">Start Project</a>
+      </div>
+
+      <div class="sp-plan sp-plan-featured sp-reveal sp-reveal-d1">
+        <div class="sp-plan-name">Growth Website</div>
+        <div class="sp-plan-price">Custom</div>
+        <div class="sp-plan-desc">For service businesses that need stronger lead flow and content depth.</div>
+        <div class="sp-plan-divider"></div>
+        <ul class="sp-plan-features">
+          <li><i class="bi bi-check-circle-fill"></i> Up to 12 pages or sections</li>
+          <li><i class="bi bi-check-circle-fill"></i> Conversion-focused landing sections</li>
+          <li><i class="bi bi-check-circle-fill"></i> Blog, case study, or insight page setup</li>
+          <li><i class="bi bi-check-circle-fill"></i> Analytics and conversion tracking</li>
+          <li><i class="bi bi-check-circle-fill"></i> Forms, CTA flow, and lead routing</li>
+          <li><i class="bi bi-check-circle-fill"></i> Priority launch QA</li>
+        </ul>
+        <a href="/get-started/signup.html" class="btn-primary-custom" style="width:100%;text-align:center;display:block">Start Project</a>
+      </div>
+
+      <div class="sp-plan sp-reveal sp-reveal-d2">
+        <div class="sp-plan-name">Custom Web Build</div>
+        <div class="sp-plan-price">Custom</div>
+        <div class="sp-plan-desc">For portals, integrations, workflows, or larger digital experiences.</div>
+        <div class="sp-plan-divider"></div>
+        <ul class="sp-plan-features">
+          <li><i class="bi bi-check-circle-fill"></i> Custom page count and interaction scope</li>
+          <li><i class="bi bi-check-circle-fill"></i> API, CRM, ERP, or marketing integrations</li>
+          <li><i class="bi bi-check-circle-fill"></i> Role-based workflows where required</li>
+          <li><i class="bi bi-check-circle-fill"></i> Performance, security, and deployment planning</li>
+          <li><i class="bi bi-check-circle-fill"></i> Dedicated support and improvement roadmap</li>
+        </ul>
+        <a href="/get-started/contact.html" class="btn-outline-custom" style="width:100%;text-align:center;display:block">Talk to Sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sp-cta">
+  <div class="container sp-cta-inner">
+    <h2 class="sp-reveal">Ready to Turn Your Website Into a Real Business Channel?</h2>
+    <p class="sp-reveal sp-reveal-d1">Build a site that explains your business clearly, earns trust quickly, and gives your team a stable foundation for future campaigns and updates.</p>
+    <div class="sp-cta-actions sp-reveal sp-reveal-d2">
+      <a href="/get-started/signup.html" class="btn-primary-custom"><i class="bi bi-globe2"></i> Start Website Project</a>
+    </div>
+  </div>
+</section>
+
+<div id="footer-root" data-include="/components/footer.html"></div>
+<button id="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/component-loader.js"></script>
+<script src="/assets/js/navigation.js"></script>
+<script src="/assets/js/main.js"></script>
+<script src="/assets/js/enhancements.js"></script>
+<script src="/assets/js/solutions.js"></script>
+</body>
+</html>
